@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:04:52+00:00",
+ "updated": "2026-11-28T23:43:39+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1543,12 +1543,12 @@
    "week": "2026-11-22",
    "class": "Topology",
    "start": "5:04 PM",
-   "end": "now",
+   "end": "6:43 PM",
    "start_min": 1024,
-   "end_min": 1024,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Topology: HW11.",
+   "end_min": 1123,
+   "minutes": 99,
+   "in_progress": false,
+   "topic": "Topology: HW11 Q3 draft fixed (Lemma 26.4, K = X−V); Q4 intervals; Q5 types in X⁺.",
    "refs": [
     "homework 11"
    ]
@@ -1903,7 +1903,7 @@
     "done": [
      "Q1"
     ],
-    "note": "Q1 drafted (apply the fixes noted 11/27); Q2 started. Next: finish Q2 with the cover {U_z} from Lemma 26.4, then Q3–Q4."
+    "note": "Q3 drafted; finish with Lemma 26.4 and K = X−V (route in the chat 11/28). Q4 and Q5 discussed. Next: write Q3 cleanly, then Q4–Q6; check Q2 is written."
    }
   },
   {
