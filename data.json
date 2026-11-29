@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:43:39+00:00",
+ "updated": "2026-11-29T00:27:03+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1551,6 +1551,23 @@
    "topic": "Topology: HW11 Q3 draft fixed (Lemma 26.4, K = X−V); Q4 intervals; Q5 types in X⁺.",
    "refs": [
     "homework 11"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "day": "Sat",
+   "week": "2026-11-22",
+   "class": "Phil of Sci",
+   "start": "7:26 PM",
+   "end": "now",
+   "start_min": 1166,
+   "end_min": 1167,
+   "minutes": 1,
+   "in_progress": true,
+   "topic": "Phil of Sci: Paper 2 reading.",
+   "refs": [
+    "paper 2",
+    "reading"
    ]
   }
  ],
