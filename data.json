@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:00:03+00:00",
+ "updated": "2026-11-30T21:09:29+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1611,8 +1611,8 @@
    "start": "3:59 PM",
    "end": "now",
    "start_min": 959,
-   "end_min": 960,
-   "minutes": 1,
+   "end_min": 969,
+   "minutes": 10,
    "in_progress": true,
    "topic": "Topology HW11: resumed; due tonight.",
    "refs": [
