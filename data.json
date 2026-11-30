@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:56:12+00:00",
+ "updated": "2026-11-30T21:56:33+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1955,7 +1955,7 @@
    "time": "11:59 PM",
    "class": "Topology",
    "title": "Homework 11",
-   "detail": "Homework 11 (Gradescope; 6 questions, 2% of grade; §26 and §29: ℚ∩[0,1] not compact, separating compact sets, local compactness, ℚ not locally compact, X⁺ connected, proper maps; worked into the Topology Reference Guide)",
+   "detail": "Homework 11 (Gradescope; 6 questions, 2% of grade; §26 and §29: ℚ∩[0,1] not compact, separating compact sets, local compactness, ℚ not locally compact, X⁺ connected, proper maps; worked into the Topology Reference Guide) Finished Mon 11/30 (submission not yet confirmed; PDF: School/Homework 11 (Topology).pdf).",
    "done": false,
    "source": "hand",
    "key": "homework 11",
@@ -1977,7 +1977,7 @@
      "Q5",
      "Q6"
     ],
-    "note": "All six written (School/Homework 11 (Topology).pdf). Q5 needs three lines: A ≠ X (not compact), A closed by 26.3, 'nonempty'. Submit by 11:59 PM tonight."
+    "note": "Finished Mon 11/30 (submission not yet confirmed)."
    }
   },
   {
