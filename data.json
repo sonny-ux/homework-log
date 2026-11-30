@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:11:35+00:00",
+ "updated": "2026-11-30T20:01:38+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1585,6 +1585,22 @@
    "refs": [
     "paper 2",
     "paper"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "week": "2026-11-29",
+   "class": "Topology",
+   "start": "3:01 PM",
+   "end": "now",
+   "start_min": 901,
+   "end_min": 901,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Topology: Homework 11, due tonight.",
+   "refs": [
+    "homework 11"
    ]
   }
  ],
