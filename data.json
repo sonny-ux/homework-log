@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:16:00+00:00",
+ "updated": "2026-12-01T07:52:41+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1675,11 +1675,11 @@
    "week": "2026-11-29",
    "class": "Woolf",
    "start": "2:15 AM",
-   "end": "now",
+   "end": "2:52 AM",
    "start_min": 135,
-   "end_min": 136,
-   "minutes": 1,
-   "in_progress": true,
+   "end_min": 172,
+   "minutes": 37,
+   "in_progress": false,
    "topic": "Woolf: reading.",
    "refs": [
     "reading"
