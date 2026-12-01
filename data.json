@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:37:59+00:00",
+ "updated": "2026-12-01T07:12:42+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1659,12 +1659,12 @@
    "week": "2026-11-29",
    "class": "Physics III",
    "start": "1:37 AM",
-   "end": "now",
+   "end": "2:12 AM",
    "start_min": 97,
-   "end_min": 97,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Physics III PS9: resumed.",
+   "end_min": 132,
+   "minutes": 35,
+   "in_progress": false,
+   "topic": "Physics III PS9: P2 (a)–(c) written, reviewed and corrected; submitted.",
    "refs": [
     "problem set 9"
    ]
@@ -2034,8 +2034,8 @@
    "time": "9:00 AM",
    "class": "Physics III",
    "title": "Problem Set 9",
-   "detail": "Problem Set 9 (20 pts, Gradescope, one merged PDF with problems tagged, written reasoning; King 6.14 and French 6-14, Fourier series)",
-   "done": false,
+   "detail": "Problem Set 9 (20 pts, Gradescope, one merged PDF with problems tagged, written reasoning; King 6.14 and French 6-14, Fourier series) Submitted Tue 12/1, about 2:12 AM (School/Problem Set 9 (Physics III).pdf).",
+   "done": true,
    "source": "hand",
    "key": "problem set 9",
    "about": "Fourier series. 1 (King 6.14): plot f(x) = (4/π)(cos x − cos 3x/3 + cos 5x/5 − …) on 0 ≤ x ≤ 4π and describe its shape. 2 (French 6-14): Fourier series on 0 ≤ x ≤ L of (a) Ax(L−x), (b) A sin(πx/L), (c) A sin(2πx/L) on the first half, 0 on the second. 20 pts, one merged PDF on Gradescope with problems tagged and written reasoning, due Tue 12/1 9:00 AM. Waves Guide: Homework, Problem Set 9.",
@@ -2047,9 +2047,12 @@
      "P2(c)"
     ],
     "done": [
-     "P1 (King 6.14)"
+     "P1 (King 6.14)",
+     "P2(a)",
+     "P2(b)",
+     "P2(c)"
     ],
-    "note": "P1 plotted (add screenshot and shape description); next P2(a)–(c), then merge PDF and submit by 9:00 AM."
+    "note": "Submitted Tue 12/1, about 2:12 AM."
    }
   },
   {
