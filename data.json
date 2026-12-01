@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:12:34+00:00",
+ "updated": "2026-12-01T06:37:59+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1651,6 +1651,22 @@
    "refs": [
     "problem set 9",
     "homework"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "week": "2026-11-29",
+   "class": "Physics III",
+   "start": "1:37 AM",
+   "end": "now",
+   "start_min": 97,
+   "end_min": 97,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Physics III PS9: resumed.",
+   "refs": [
+    "problem set 9"
    ]
   }
  ],
