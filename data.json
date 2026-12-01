@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:09:16+00:00",
+ "updated": "2026-12-01T06:12:34+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1642,14 +1642,15 @@
    "week": "2026-11-29",
    "class": "Physics III",
    "start": "10:49 PM",
-   "end": "now",
+   "end": "1:11 AM",
    "start_min": 1369,
-   "end_min": 1369,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Physics III PS9 (Fourier series): started.",
+   "end_min": 1440,
+   "minutes": 71,
+   "in_progress": false,
+   "topic": "Physics III PS9: P1 plotted in Desmos (square wave); P2 modes as sine terms, why they add, the coefficient formula.",
    "refs": [
-    "problem set 9"
+    "problem set 9",
+    "homework"
    ]
   }
  ],
@@ -2029,8 +2030,10 @@
      "P2(b)",
      "P2(c)"
     ],
-    "done": [],
-    "note": "Not started; worked pages are in the Waves Guide (Homework, Problem Set 9)."
+    "done": [
+     "P1 (King 6.14)"
+    ],
+    "note": "P1 plotted (add screenshot and shape description); next P2(a)–(c), then merge PDF and submit by 9:00 AM."
    }
   },
   {
