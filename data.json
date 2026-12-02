@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:15:10+00:00",
+ "updated": "2026-12-02T21:39:30+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1715,6 +1715,22 @@
    "topic": "Woolf: reading (resumed).",
    "refs": [
     "reading"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "week": "2026-11-29",
+   "class": "Phil of Sci",
+   "start": "4:39 PM",
+   "end": "now",
+   "start_min": 999,
+   "end_min": 999,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Phil of Sci: Paper 2 on Popper (writing).",
+   "refs": [
+    "paper 2"
    ]
   }
  ],
