@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:39:30+00:00",
+ "updated": "2026-12-02T22:30:08+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1723,14 +1723,15 @@
    "week": "2026-11-29",
    "class": "Phil of Sci",
    "start": "4:39 PM",
-   "end": "now",
+   "end": "5:29 PM",
    "start_min": 999,
-   "end_min": 999,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Phil of Sci: Paper 2 on Popper (writing).",
+   "end_min": 1049,
+   "minutes": 50,
+   "in_progress": false,
+   "topic": "Phil of Sci: Paper 2 on Popper, draft review and outline.",
    "refs": [
-    "paper 2"
+    "paper 2",
+    "problem set"
    ]
   }
  ],
@@ -2138,9 +2139,11 @@
      "Revise"
     ],
     "done": [
-     "Choose prompt"
+     "Choose prompt",
+     "Read",
+     "Outline"
     ],
-    "note": "Opening paragraphs drafted 11/28 (fixes pending: attribute the descriptive problem to Hempel and Goodman; untangle paragraph 2; corroborated, not confirmed; citations). Next: Hume Enquiry IV and opening of V; Popper Ch. 1 §4–6; Ch. 10 §79–82, §85."
+    "note": "Due today (Wed 12/2). Draft in progress: 3 paragraphs from interview notes; outline set (Hume's two halves; justificatory §1; descriptive §2–3; solution §6 and corroboration). Next: write the descriptive section, expand §1, cite the video by timestamp."
    }
   }
  ],
