@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:47:19+00:00",
+ "updated": "2026-12-03T04:18:02+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1740,14 +1740,16 @@
    "week": "2026-11-29",
    "class": "Phil of Sci",
    "start": "6:47 PM",
-   "end": "now",
+   "end": "11:17 PM",
    "start_min": 1127,
-   "end_min": 1127,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Phil of Sci: Paper 2 on Popper (writing, resumed).",
+   "end_min": 1397,
+   "minutes": 270,
+   "in_progress": false,
+   "topic": "Phil of Sci: Paper 2 on Popper finished and submitted.",
    "refs": [
-    "paper 2"
+    "paper 2",
+    "paper",
+    "problem set"
    ]
   }
  ],
@@ -2141,8 +2143,8 @@
    "time": null,
    "class": "Phil of Sci",
    "title": "Paper 2",
-   "detail": "Paper 2 (5 pages, double spaced; eight prompts in School/syllabi/Philosophy of Science paper 2.md; leaning toward 8, Popper on the descriptive and justificatory problems of induction) Popper is not on the syllabus: check for an assigned reading. Reading guide: School/reading guides/Phil of Sci paper 2 - prompt 8 (Popper).md",
-   "done": false,
+   "detail": "Paper 2 (5 pages, double spaced; eight prompts in School/syllabi/Philosophy of Science paper 2.md; leaning toward 8, Popper on the descriptive and justificatory problems of induction) Popper is not on the syllabus: check for an assigned reading. Reading guide: School/reading guides/Phil of Sci paper 2 - prompt 8 (Popper).md Submitted Wed 12/2, about 11:17 PM.",
+   "done": true,
    "source": "hand",
    "key": "paper 2",
    "about": "Second paper, 5 pages double spaced, due Wed 12/2. Eight prompts on laws (Humean vs governing; Hempel, Lewis, Goodman, Armstrong, Maudlin, van Fraassen, Cartwright) and induction (Hempel, Goodman, Popper). Leaning toward prompt 8: Popper's attitude to the descriptive and justificatory problems of induction and his proposed solution.",
@@ -2157,9 +2159,11 @@
     "done": [
      "Choose prompt",
      "Read",
-     "Outline"
+     "Outline",
+     "Draft",
+     "Revise"
     ],
-    "note": "Due today (Wed 12/2). Draft in progress: 3 paragraphs from interview notes; outline set (Hume's two halves; justificatory §1; descriptive §2–3; solution §6 and corroboration). Next: write the descriptive section, expand §1, cite the video by timestamp."
+    "note": "Submitted Wed 12/2, about 11:17 PM."
    }
   }
  ],
