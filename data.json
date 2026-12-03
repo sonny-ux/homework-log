@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:18:02+00:00",
+ "updated": "2026-12-03T06:11:53+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1750,6 +1750,22 @@
     "paper 2",
     "paper",
     "problem set"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "week": "2026-11-29",
+   "class": "Woolf",
+   "start": "1:11 AM",
+   "end": "now",
+   "start_min": 71,
+   "end_min": 71,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Woolf: reading The Waves.",
+   "refs": [
+    "reading"
    ]
   }
  ],
