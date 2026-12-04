@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:33:45+00:00",
+ "updated": "2026-12-04T18:49:40+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2180,6 +2180,28 @@
      "Revise"
     ],
     "note": "Submitted Wed 12/2, about 11:17 PM."
+   }
+  },
+  {
+   "due": "2026-12-06",
+   "time": "9:00 AM",
+   "class": "Physics III",
+   "title": "Problem Set 10",
+   "detail": "Problem Set 10 (50 pts, Gradescope, one merged PDF with problems tagged, written reasoning; King 6.12 Fourier series of f(x)=αx, King 7.11 pin-hole camera optimum diameter, King 8.4 group and phase velocity / plasma dispersion, French 7-17 superposed waves and group velocity, French 7-19 group vs phase velocity from a ν–k graph; PDF: School/Problem Set 10 (Physics III) - assignment.pdf)",
+   "done": false,
+   "source": "hand",
+   "key": "problem set 10",
+   "about": "Fourier sine series of αx on [0,L]; pin-hole camera: geometric vs diffraction blurring, optimum d ≈ √(2.44λl); group vs phase velocity, dispersion ω² = ω₀² + c²k² in a plasma; beats of two waves (group velocity, spacing of zeros); qualitative v_g vs v_p from a concave ν–k graph.",
+   "progress": {
+    "parts": [
+     "P1 (King 6.12)",
+     "P2 (King 7.11)",
+     "P3 (King 8.4)",
+     "P4 (French 7-17)",
+     "P5 (French 7-19)"
+    ],
+    "done": [],
+    "note": "Due Sun 12/6, 9:00 AM. Not started."
    }
   },
   {
