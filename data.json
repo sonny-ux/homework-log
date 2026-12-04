@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:00:59+00:00",
+ "updated": "2026-12-04T20:30:28+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1783,6 +1783,22 @@
    "refs": [
     "homework 12",
     "reading"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "week": "2026-11-29",
+   "class": "Topology",
+   "start": "3:30 PM",
+   "end": "now",
+   "start_min": 930,
+   "end_min": 930,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Topology: HW12, compact-open topology (resumed).",
+   "refs": [
+    "homework 12"
    ]
   }
  ],
