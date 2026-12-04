@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:49:21+00:00",
+ "updated": "2026-12-04T22:05:34+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1791,12 +1791,12 @@
    "week": "2026-11-29",
    "class": "Topology",
    "start": "3:30 PM",
-   "end": "now",
+   "end": "5:05 PM",
    "start_min": 930,
-   "end_min": 949,
-   "minutes": 19,
-   "in_progress": true,
-   "topic": "Topology: HW12, compact-open topology (resumed).",
+   "end_min": 1025,
+   "minutes": 95,
+   "in_progress": false,
+   "topic": "Topology: HW12 Q1 checked; Q2 (a)–(c) worked through.",
    "refs": [
     "homework 12"
    ]
@@ -2255,8 +2255,11 @@
      "Q4",
      "Q5"
     ],
-    "done": [],
-    "note": "Due Mon 12/7, 11:59 PM. Compact-open topology; pages for every question in the Topology guide."
+    "done": [
+     "Q1",
+     "Q2"
+    ],
+    "note": "Due Mon 12/7, 11:59 PM. Q1 and Q2 done (2(c) write-up to finish); next Q3, the retraction map."
    }
   }
  ],
