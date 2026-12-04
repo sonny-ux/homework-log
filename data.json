@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:30:28+00:00",
+ "updated": "2026-12-04T20:49:21+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1793,8 +1793,8 @@
    "start": "3:30 PM",
    "end": "now",
    "start_min": 930,
-   "end_min": 930,
-   "minutes": 0,
+   "end_min": 949,
+   "minutes": 19,
    "in_progress": true,
    "topic": "Topology: HW12, compact-open topology (resumed).",
    "refs": [
