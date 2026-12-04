@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:49:40+00:00",
+ "updated": "2026-12-04T18:50:32+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1766,6 +1766,22 @@
    "topic": "Woolf: reading The Waves.",
    "refs": [
     "reading"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "week": "2026-11-29",
+   "class": "Topology",
+   "start": "1:50 PM",
+   "end": "now",
+   "start_min": 830,
+   "end_min": 830,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Topology: HW12, compact-open topology.",
+   "refs": [
+    "homework 12"
    ]
   }
  ],
