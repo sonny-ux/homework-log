@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:43:07+00:00",
+ "updated": "2026-12-04T18:33:45+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2180,6 +2180,28 @@
      "Revise"
     ],
     "note": "Submitted Wed 12/2, about 11:17 PM."
+   }
+  },
+  {
+   "due": "2026-12-07",
+   "time": "11:59 PM",
+   "class": "Topology",
+   "title": "Homework 12",
+   "detail": "Homework 12 (Gradescope; 5 questions, 2% of grade; compact-open topology on C(X,Y): Hausdorff, neighbourhoods of id in C(ℝ,ℝ), restriction map continuous, embedding into ∏ C(A,Y) over compact A, loop space Ω_yY and homotopies of loops; PDF: School/Homework 12 (Topology) - assignment.pdf)",
+   "done": false,
+   "source": "hand",
+   "key": "homework 12",
+   "about": "Compact-open topology on C(X,Y) (§46): Hausdorff when Y is; neighbourhoods of id in C(ℝ,ℝ) and a non-open set; restriction is continuous; embedding into ∏ C(A,Y) over compact A; paths in the loop space Ω_yY are homotopies of loops. Note the typo F(s,1)=f'(1) for f'(s) in Q5.",
+   "progress": {
+    "parts": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5"
+    ],
+    "done": [],
+    "note": "Due Mon 12/7, 11:59 PM. Compact-open topology; pages for every question in the Topology guide."
    }
   }
  ],
