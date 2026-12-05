@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:12:29+00:00",
+ "updated": "2026-12-05T19:46:44+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1833,6 +1833,22 @@
    "refs": [
     "paper 4",
     "reading"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "week": "2026-11-29",
+   "class": "Lit Study",
+   "start": "2:46 PM",
+   "end": "now",
+   "start_min": 886,
+   "end_min": 886,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Lit Study: final project (resumed).",
+   "refs": [
+    "paper 4"
    ]
   }
  ],
