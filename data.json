@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:46:26+00:00",
+ "updated": "2026-12-05T01:42:18+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1807,12 +1807,12 @@
    "week": "2026-11-29",
    "class": "Lit Study",
    "start": "5:51 PM",
-   "end": "now",
+   "end": "8:42 PM",
    "start_min": 1071,
-   "end_min": 1126,
-   "minutes": 55,
-   "in_progress": true,
-   "topic": "Lit Study: final project planning (dialogue poem + Hamlet).",
+   "end_min": 1242,
+   "minutes": 171,
+   "in_progress": false,
+   "topic": "Lit Study: final project; choosing poems to pair with Hamlet.",
    "refs": [
     "paper 4",
     "reading"
