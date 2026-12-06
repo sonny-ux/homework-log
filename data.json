@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:41:05+00:00",
+ "updated": "2026-12-06T22:54:59+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1859,8 +1859,8 @@
    "start": "5:41 PM",
    "end": "now",
    "start_min": 1061,
-   "end_min": 1061,
-   "minutes": 0,
+   "end_min": 1074,
+   "minutes": 13,
    "in_progress": true,
    "topic": "Lit Study: final project.",
    "refs": [
@@ -2286,7 +2286,7 @@
    "time": "9:00 AM",
    "class": "Physics III",
    "title": "Problem Set 10",
-   "detail": "Problem Set 10 (50 pts, Gradescope, one merged PDF with problems tagged, written reasoning; King 6.12 Fourier series of f(x)=αx, King 7.11 pin-hole camera optimum diameter, King 8.4 group and phase velocity / plasma dispersion, French 7-17 superposed waves and group velocity, French 7-19 group vs phase velocity from a ν–k graph; PDF: School/Problem Set 10 (Physics III) - assignment.pdf)",
+   "detail": "Problem Set 10 (50 pts, Gradescope, one merged PDF with problems tagged, written reasoning; King 6.12 Fourier series of f(x)=αx, King 7.11 pin-hole camera optimum diameter, King 8.4 group and phase velocity / plasma dispersion, French 7-17 superposed waves and group velocity, French 7-19 group vs phase velocity from a ν–k graph; PDF: School/Problem Set 10 (Physics III) - assignment.pdf) Missed the 9:00 AM deadline (noticed Sun 12/6, 5:41 PM); check Gradescope for a late window (PS8's was one week). you plan to work on it tonight.",
    "done": false,
    "source": "hand",
    "key": "problem set 10",
@@ -2300,7 +2300,7 @@
      "P5 (French 7-19)"
     ],
     "done": [],
-    "note": "Due Sun 12/6, 9:00 AM. Not started."
+    "note": "Due Sun 12/6, 9:00 AM; missed, late window to check. Not started; Jackson plans to start tonight."
    }
   },
   {
