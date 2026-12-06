@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:14:46+00:00",
+ "updated": "2026-12-06T22:41:05+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1847,6 +1847,22 @@
    "minutes": 88,
    "in_progress": false,
    "topic": "Lit Study: textual analysis of the poem \"Sonnet\".",
+   "refs": [
+    "paper 4"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "week": "2026-12-06",
+   "class": "Lit Study",
+   "start": "5:41 PM",
+   "end": "now",
+   "start_min": 1061,
+   "end_min": 1061,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Lit Study: final project.",
    "refs": [
     "paper 4"
    ]
