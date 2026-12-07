@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:34:00+00:00",
+ "updated": "2026-12-07T22:01:46+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1893,8 +1893,8 @@
    "start": "4:33 PM",
    "end": "now",
    "start_min": 993,
-   "end_min": 994,
-   "minutes": 1,
+   "end_min": 1021,
+   "minutes": 28,
    "in_progress": true,
    "topic": "Topology: HW12 Q3–Q5.",
    "refs": [
