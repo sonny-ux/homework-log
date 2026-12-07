@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:01:46+00:00",
+ "updated": "2026-12-07T22:10:30+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1891,12 +1891,12 @@
    "week": "2026-12-06",
    "class": "Topology",
    "start": "4:33 PM",
-   "end": "now",
+   "end": "5:10 PM",
    "start_min": 993,
-   "end_min": 1021,
-   "minutes": 28,
-   "in_progress": true,
-   "topic": "Topology: HW12 Q3–Q5.",
+   "end_min": 1030,
+   "minutes": 37,
+   "in_progress": false,
+   "topic": "Topology: HW12 Q3; guide pictures added.",
    "refs": [
     "homework 12"
    ]
@@ -2357,9 +2357,10 @@
     ],
     "done": [
      "Q1",
-     "Q2"
+     "Q2",
+     "Q3"
     ],
-    "note": "Due Mon 12/7, 11:59 PM. Q1 and Q2 done (2(c) write-up to finish); next Q3, the retraction map."
+    "note": "Due tonight, Mon 12/7, 11:59 PM. Q1–Q3 worked (2(c) and Q3 write-ups to finish); next Q4 (embedding into the product), then Q5 (loop space)."
    }
   }
  ],
