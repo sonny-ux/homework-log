@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:37:19+00:00",
+ "updated": "2026-12-08T19:51:41+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1907,12 +1907,12 @@
    "week": "2026-12-06",
    "class": "Topology",
    "start": "11:21 PM",
-   "end": "2:21 AM",
+   "end": "4:35 AM",
    "start_min": 1401,
    "end_min": 1440,
    "minutes": 39,
    "in_progress": false,
-   "topic": "Topology: HW12 Q4–Q5 finished, submitted; final review, Practice quiz built.",
+   "topic": "Topology: HW12 submitted; final review, Practice quiz built (to 4:35 AM).",
    "refs": [
     "homework 12"
    ]
@@ -1921,15 +1921,17 @@
    "date": "2026-12-08",
    "day": "Tue",
    "week": "2026-12-06",
-   "class": "Topology",
-   "start": "4:00 AM",
-   "end": "4:35 AM",
-   "start_min": 240,
-   "end_min": 275,
-   "minutes": 35,
-   "in_progress": false,
-   "topic": "Topology final review: quiz search; products of indexed families; fibres.",
-   "refs": []
+   "class": "Physics III",
+   "start": "2:29 PM",
+   "end": "now",
+   "start_min": 869,
+   "end_min": 891,
+   "minutes": 22,
+   "in_progress": true,
+   "topic": "Physics: Problem Set 10 (late).",
+   "refs": [
+    "problem set 10"
+   ]
   }
  ],
  "assignments": [
@@ -2364,7 +2366,7 @@
      "P5 (French 7-19)"
     ],
     "done": [],
-    "note": "Due Sun 12/6, 9:00 AM; missed, late window to check. Not started; Jackson plans to start tonight."
+    "note": "Late (was due Sun 12/6, 9:00 AM). Started Tue 12/8, 2:29 PM; all five problems worked in the Waves Guide (#p/ps10-1 to ps10-5). Next: write up and submit."
    }
   },
   {
