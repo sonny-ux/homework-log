@@ -652,7 +652,13 @@ function renderWeek(){
   for (var i = 0; i < 7; i++){
     var d = new Date(weekStart); d.setDate(d.getDate() + i); var ds = iso(d), tot = 0;
     html += '<div class="col" style="height:' + height + 'px">';
-    ss.filter(function(s){ return s.date === ds; }).forEach(function(s){
+    // a session split at midnight in the log (end 12:00 AM, then 12:00 AM on the next row) is drawn as one block
+    var dayS = ss.filter(function(s){ return s.date === ds; }).sort(function(a,b){ return a.start_min - b.start_min; }), drawn = [];
+    dayS.forEach(function(s){ var p = drawn[drawn.length-1];
+      if (p && !p.in_progress && !s.in_progress && p['class'] === s['class'] && p.end_min === s.start_min && p.end_min % 1440 === 0){
+        p.end_min = s.end_min; p.end = s.end; p.minutes = (p.minutes||0) + (s.minutes||0);
+      } else drawn.push(Object.assign({}, s)); });
+    drawn.forEach(function(s){
       var nowMin = new Date().getHours()*60 + new Date().getMinutes();
       var end = s.in_progress ? (s.date === iso(new Date()) ? Math.max(nowMin, s.start_min + 10) : s.start_min + 30) : (s.end_min > s.start_min ? s.end_min : 24*60);
       var top = (s.start_min - lo)*px, h = Math.max((end - s.start_min)*px, 6);
@@ -1225,7 +1231,7 @@ document.querySelectorAll('nav.seg a').forEach(function(a){
   window.addEventListener('scroll', onScroll, {passive:true}); window.addEventListener('load', onScroll);
 })();
 
-var APP_BUILD = "0d4a064aa9";
+var APP_BUILD = "2045c68d9a";
 window.checkBuild = function(){
   if (APP_BUILD === "dev") return;
   fetch('index.html?check=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(t){
