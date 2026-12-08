@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:51:41+00:00",
+ "updated": "2026-12-08T21:01:54+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1923,12 +1923,12 @@
    "week": "2026-12-06",
    "class": "Physics III",
    "start": "2:29 PM",
-   "end": "now",
+   "end": "4:01 PM",
    "start_min": 869,
-   "end_min": 891,
-   "minutes": 22,
-   "in_progress": true,
-   "topic": "Physics: Problem Set 10 (late).",
+   "end_min": 961,
+   "minutes": 92,
+   "in_progress": false,
+   "topic": "Physics: Problem Set 10 (late); guide pages for P1–P5.",
    "refs": [
     "problem set 10"
    ]
@@ -2366,7 +2366,7 @@
      "P5 (French 7-19)"
     ],
     "done": [],
-    "note": "Late (was due Sun 12/6, 9:00 AM). Started Tue 12/8, 2:29 PM; all five problems worked in the Waves Guide (#p/ps10-1 to ps10-5). Next: write up and submit."
+    "note": "Late (was due Sun 12/6, 9:00 AM). Worked Tue 12/8, 2:29–4:01 PM; all five problems are in the Waves Guide (#p/ps10-1 to ps10-5). Next: finish any open problems, write up, submit on Gradescope (check the late window)."
    }
   },
   {
