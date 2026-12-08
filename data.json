@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:57:49+00:00",
+ "updated": "2026-12-08T22:38:53+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1907,7 +1907,7 @@
    "week": "2026-12-06",
    "class": "Topology",
    "start": "11:21 PM",
-   "end": "4:35 AM",
+   "end": "12:00 AM",
    "start_min": 1401,
    "end_min": 1440,
    "minutes": 39,
@@ -1916,6 +1916,20 @@
    "refs": [
     "homework 12"
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "week": "2026-12-06",
+   "class": "Topology",
+   "start": "12:00 AM",
+   "end": "4:35 AM",
+   "start_min": 0,
+   "end_min": 275,
+   "minutes": 275,
+   "in_progress": false,
+   "topic": "Topology final review: Practice quiz, products article (to 4:35 AM).",
+   "refs": []
   },
   {
    "date": "2026-12-08",
@@ -1941,8 +1955,8 @@
    "start": "4:57 PM",
    "end": "now",
    "start_min": 1017,
-   "end_min": 1017,
-   "minutes": 0,
+   "end_min": 1058,
+   "minutes": 41,
    "in_progress": true,
    "topic": "Physics: Problem Set 10 (late), continued.",
    "refs": [
