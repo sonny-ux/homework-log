@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:10:30+00:00",
+ "updated": "2026-12-08T04:22:05+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1897,6 +1897,22 @@
    "minutes": 37,
    "in_progress": false,
    "topic": "Topology: HW12 Q3; guide pictures added.",
+   "refs": [
+    "homework 12"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "week": "2026-12-06",
+   "class": "Topology",
+   "start": "11:21 PM",
+   "end": "now",
+   "start_min": 1401,
+   "end_min": 1402,
+   "minutes": 1,
+   "in_progress": true,
+   "topic": "Topology: HW12 Q4–Q5, deadline push.",
    "refs": [
     "homework 12"
    ]
