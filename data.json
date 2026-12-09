@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:11:07+00:00",
+ "updated": "2026-12-09T00:35:14+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1953,14 +1953,15 @@
    "week": "2026-12-06",
    "class": "Physics III",
    "start": "4:57 PM",
-   "end": "now",
+   "end": "7:34 PM",
    "start_min": 1017,
-   "end_min": 1091,
-   "minutes": 74,
-   "in_progress": true,
-   "topic": "Physics: Problem Set 10 (late), continued.",
+   "end_min": 1174,
+   "minutes": 157,
+   "in_progress": false,
+   "topic": "Physics: PS10 P2 (pin-hole camera, s_geo and s_diff); P2 concept pages.",
    "refs": [
-    "problem set 10"
+    "problem set 10",
+    "homework"
    ]
   }
  ],
@@ -2396,7 +2397,7 @@
      "P5 (French 7-19)"
     ],
     "done": [],
-    "note": "Late (was due Sun 12/6, 9:00 AM). Worked Tue 12/8, 2:29–4:01 PM; all five problems are in the Waves Guide (#p/ps10-1 to ps10-5). Next: finish any open problems, write up, submit on Gradescope (check the late window)."
+    "note": "Late (was due Sun 12/6, 9:00 AM). Worked Tue 12/8, 2:29–4:01 and 4:57–7:34 PM; P2 gone through in the chat. All five problems are in the Waves Guide. Next: finish, write up, submit (check the late window)."
    }
   },
   {
