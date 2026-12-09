@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:20:43+00:00",
+ "updated": "2026-12-09T23:36:56+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2448,6 +2448,27 @@
      "Q5"
     ],
     "note": "Submitted around midnight Mon 12/7 (rushed); next: reread the concepts."
+   }
+  },
+  {
+   "due": "2026-12-13",
+   "time": "9:00 AM",
+   "class": "Physics III",
+   "title": "Problem Set 11",
+   "detail": "Problem Set 11 (25 pts, Gradescope, one merged PDF with problems tagged, written reasoning; one problem: quantum particle in a 1D infinite box: (a) solve the time-independent Schrödinger equation for the allowed energies, (b) the wavefunctions, (c) normalization factor, (d) probability of finding the ground state between a/2 and 3a/4; PDF: School/Problem Set 11 (Physics III) - assignment.pdf). Problem page in the Waves Guide (#p/ps11-1).",
+   "done": false,
+   "source": "hand",
+   "key": "problem set 11",
+   "about": "One problem (25 pts): a quantum particle in a 1D infinite box. Solve the time-independent Schrödinger equation for the allowed energies, write the wavefunctions, normalize them, and find the probability of finding the ground state between a/2 and 3a/4.",
+   "progress": {
+    "parts": [
+     "(a) allowed energies",
+     "(b) wavefunctions",
+     "(c) normalization",
+     "(d) probability a/2 to 3a/4"
+    ],
+    "done": [],
+    "note": "Due Sun 12/13, 9:00 AM. Worked in the Waves Guide (#p/ps11-1); read the Quantum tab first. Not started."
    }
   }
  ],
