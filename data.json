@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:42:05+00:00",
+ "updated": "2026-12-10T00:51:23+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -1988,8 +1988,8 @@
    "start": "6:37 PM",
    "end": "now",
    "start_min": 1117,
-   "end_min": 1182,
-   "minutes": 65,
+   "end_min": 1191,
+   "minutes": 74,
    "in_progress": true,
    "topic": "Topology final review: Practice quiz.",
    "refs": []
