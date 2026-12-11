@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:55:21+00:00",
+ "updated": "2026-12-11T23:01:31+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2024,6 +2024,20 @@
    "in_progress": false,
    "topic": "Philosophy of Science (worked off chat).",
    "refs": []
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri",
+   "week": "2026-12-06",
+   "class": "Physics III",
+   "start": "6:01 PM",
+   "end": "now",
+   "start_min": 1081,
+   "end_min": 1081,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Physics final prep: review-class notes.",
+   "refs": []
   }
  ],
  "assignments": [
@@ -2515,6 +2529,17 @@
     "done": [],
     "note": "Due Sun 12/13, 9:00 AM. Worked in the Waves Guide (#p/ps11-1); read the Quantum tab first. Not started."
    }
+  },
+  {
+   "due": "2026-12-15",
+   "time": null,
+   "class": "Physics III",
+   "title": "Final review session 2, Pupin 215",
+   "detail": "Final review session 2, Pupin 215 (from the 12/10 review class). Exam date to confirm.",
+   "done": false,
+   "source": "hand",
+   "key": "",
+   "about": ""
   }
  ],
  "plan": {
