@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:15:46+00:00",
+ "updated": "2026-12-12T08:54:32+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2031,12 +2031,26 @@
    "week": "2026-12-06",
    "class": "Phil of Sci",
    "start": "3:00 AM",
-   "end": "now",
+   "end": "3:54 AM",
    "start_min": 180,
-   "end_min": 195,
-   "minutes": 15,
+   "end_min": 234,
+   "minutes": 54,
+   "in_progress": false,
+   "topic": "Philosophy of Science (worked off chat).",
+   "refs": []
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat",
+   "week": "2026-12-06",
+   "class": "Physics III",
+   "start": "3:54 AM",
+   "end": "now",
+   "start_min": 234,
+   "end_min": 234,
+   "minutes": 0,
    "in_progress": true,
-   "topic": "Philosophy of Science (working off chat).",
+   "topic": "Physics final prep: Final tab, lecture problems, flash cards.",
    "refs": []
   }
  ],
