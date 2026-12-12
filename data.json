@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:30:40+00:00",
+ "updated": "2026-12-12T10:31:06+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2061,13 +2061,15 @@
    "week": "2026-12-06",
    "class": "Topology",
    "start": "5:02 AM",
-   "end": "now",
+   "end": "5:30 AM",
    "start_min": 302,
    "end_min": 330,
    "minutes": 28,
-   "in_progress": true,
-   "topic": "Topology final review.",
-   "refs": []
+   "in_progress": false,
+   "topic": "Topology final review: Practice quiz; giveaway answers removed.",
+   "refs": [
+    "homework 12"
+   ]
   }
  ],
  "assignments": [
