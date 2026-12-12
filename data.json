@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:34:21+00:00",
+ "updated": "2026-12-12T09:38:08+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2047,8 +2047,8 @@
    "start": "3:54 AM",
    "end": "now",
    "start_min": 234,
-   "end_min": 274,
-   "minutes": 40,
+   "end_min": 278,
+   "minutes": 44,
    "in_progress": true,
    "topic": "Physics final prep: Final tab, lecture problems, flash cards.",
    "refs": []
