@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:01:42+00:00",
+ "updated": "2026-12-12T10:02:26+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2045,12 +2045,28 @@
    "week": "2026-12-06",
    "class": "Physics III",
    "start": "3:54 AM",
-   "end": "now",
+   "end": "5:02 AM",
    "start_min": 234,
-   "end_min": 301,
-   "minutes": 67,
+   "end_min": 302,
+   "minutes": 68,
+   "in_progress": false,
+   "topic": "Physics final prep: unit 1; k/m, ω, differential equations; new guide pages.",
+   "refs": [
+    "reading"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat",
+   "week": "2026-12-06",
+   "class": "Topology",
+   "start": "5:02 AM",
+   "end": "now",
+   "start_min": 302,
+   "end_min": 302,
+   "minutes": 0,
    "in_progress": true,
-   "topic": "Physics final prep: Final tab, lecture problems, flash cards.",
+   "topic": "Topology final review.",
    "refs": []
   }
  ],
