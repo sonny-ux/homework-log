@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:01:22+00:00",
+ "updated": "2026-12-13T02:01:31+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2091,12 +2091,12 @@
    "week": "2026-12-06",
    "class": "Physics III",
    "start": "8:00 PM",
-   "end": "now",
+   "end": "9:01 PM",
    "start_min": 1200,
    "end_min": 1261,
    "minutes": 61,
-   "in_progress": true,
-   "topic": "Physics final prep.",
+   "in_progress": false,
+   "topic": "Physics final prep: unit 2; lag, x_p, ω_d, resonance formulas.",
    "refs": []
   }
  ],
