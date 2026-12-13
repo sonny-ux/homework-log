@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:39:27+00:00",
+ "updated": "2026-12-13T20:39:54+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2150,12 +2150,12 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "2:18 PM",
-   "end": "now",
+   "end": "3:39 PM",
    "start_min": 858,
    "end_min": 939,
    "minutes": 81,
-   "in_progress": true,
-   "topic": "Physics III: session in progress.",
+   "in_progress": false,
+   "topic": "Physics final prep, P1 cards: q, q = A cos(ωt − δ), lag at resonance; equation cards.",
    "refs": []
   }
  ],
