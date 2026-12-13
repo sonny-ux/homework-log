@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:13:46+00:00",
+ "updated": "2026-12-13T22:14:09+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2164,12 +2164,12 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "4:34 PM",
-   "end": "now",
+   "end": "5:13 PM",
    "start_min": 994,
    "end_min": 1033,
    "minutes": 39,
-   "in_progress": true,
-   "topic": "Physics III: session in progress.",
+   "in_progress": false,
+   "topic": "Physics final prep: tutorial order explained; tabs added to the Waves Guide.",
    "refs": []
   }
  ],
