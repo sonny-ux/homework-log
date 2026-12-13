@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:12:33+00:00",
+ "updated": "2026-12-13T01:12:48+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2090,11 +2090,11 @@
    "day": "Sat",
    "week": "2026-12-06",
    "class": "Physics III",
-   "start": "8:12 PM",
+   "start": "8:00 PM",
    "end": "now",
-   "start_min": 1212,
+   "start_min": 1200,
    "end_min": 1212,
-   "minutes": 0,
+   "minutes": 12,
    "in_progress": true,
    "topic": "Physics final prep.",
    "refs": []
