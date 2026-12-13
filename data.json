@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:10:10+00:00",
+ "updated": "2026-12-13T17:14:02+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2138,8 +2138,8 @@
    "start": "12:00 PM",
    "end": "now",
    "start_min": 720,
-   "end_min": 730,
-   "minutes": 10,
+   "end_min": 734,
+   "minutes": 14,
    "in_progress": true,
    "topic": "Physics III: session in progress.",
    "refs": []
