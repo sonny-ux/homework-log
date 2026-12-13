@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:25:40+00:00",
+ "updated": "2026-12-13T09:22:00+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2122,12 +2122,12 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "3:25 AM",
-   "end": "now",
+   "end": "4:21 AM",
    "start_min": 205,
-   "end_min": 205,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Physics (resumed).",
+   "end_min": 261,
+   "minutes": 56,
+   "in_progress": false,
+   "topic": "Physics final prep: card tutorials; jump list, worked-process folds.",
    "refs": []
   }
  ],
