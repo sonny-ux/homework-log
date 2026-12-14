@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:12:31+00:00",
+ "updated": "2026-12-14T02:13:20+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2740,7 +2740,7 @@
    ],
    "carry": [
     "Physics: finish Problem 1 (steps 9–10) and Problem 3",
-    "Lit Study Paper 4: due date to confirm; Hamlet voice and the statement left"
+    "Lit Study Paper 4 (due date unknown): Hamlet voice Thu 12/17 evening, statement Mon 12/21 evening, revise and submit Wed 12/23"
    ]
   },
   "days": [
@@ -2801,9 +2801,9 @@
     "plan": [
      "Morning (~1 h, light) · the Final tab formula sheet (#fs-final) and the seven tutorial formula sheets, expressions only: say what each one is for",
      "Eat; get there early",
-     "Evening, after the exam: rest. Optional 30 min: Phil of Sci, list the likely essay questions, one per syllabus unit (what has the course kept asking?)"
+     "Evening (~1.5 h) · Lit Study Paper 4, the Hamlet voice: draft the Hamlet lines of the dialogue poem to answer the 'Sonnet' cento (a creative change of pace after the exam)"
     ],
-    "goal": "Physics final"
+    "goal": "Physics final; Paper 4 Hamlet voice drafted"
    },
    {
     "date": "2026-12-18",
@@ -2845,17 +2845,18 @@
     ],
     "plan": [
      "Morning (~45 min, light) · read the essay plans once; pack the books, the binder pages and the index (open book)",
-     "Evening (~1.5 h) · Topology chunk 6, function spaces and homotopy (§46, §51–52): compact-open topology, path homotopy, concatenation, π₁; countability (§30)"
+     "Evening (~2 h) · Lit Study Paper 4, project statement draft (1000–1500 words): the rationale of the dialogue poem; at least two course literary texts (the sonnets, Hamlet) and one critical text, cited in MLA or Chicago; critique your own text as its author"
     ],
-    "goal": "Phil of Sci final; Topology chunk 6"
+    "goal": "Phil of Sci final; Paper 4 statement drafted"
    },
    {
     "date": "2026-12-22",
     "classes": [],
     "plan": [
-     "Topology block 1 (~2 h) · whole course from the Practice quiz, then every item missed, in the Topology guide's articles",
-     "Topology block 2 (~1.5 h) · the two midterms' practice exams and HW 8–12 problems, worked from the statement without looking",
-     "Topology block 3 (~1 h) · definitions and theorem statements from memory (the Atlas); bed early (exam at 8:30)"
+     "Topology block 1 (~1.5 h) · Chunk 6, function spaces and homotopy (§46, §51–52): compact-open topology, path homotopy, concatenation, π₁; countability (§30)",
+     "Topology block 2 (~2 h) · whole course from the Practice quiz, then every item missed, in the Topology guide's articles",
+     "Topology block 3 (~1.5 h) · the two midterms' practice exams and HW 8–12 problems, worked from the statement without looking",
+     "Topology (~30 min) · definitions and theorem statements from memory (the Atlas); bed early (exam at 8:30)"
     ],
     "goal": "Topology ready"
    },
@@ -2866,9 +2867,9 @@
     ],
     "plan": [
      "Light breakfast; 20 min of definitions only",
-     "After: Lit Study Paper 4 once its due date is known (Hamlet voice, then the project statement)"
+     "After the exam (~2 h) · Lit Study Paper 4: revise the poem and the statement together, format (heading, title, double-spaced, works cited), and submit if due"
     ],
-    "goal": "Topology final"
+    "goal": "Topology final; Paper 4 finished"
    }
   ]
  }
