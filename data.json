@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:39:55+00:00",
+ "updated": "2026-12-14T20:40:23+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2230,13 +2230,15 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "2:35 PM",
-   "end": "now",
+   "end": "3:40 PM",
    "start_min": 875,
-   "end_min": 939,
-   "minutes": 64,
-   "in_progress": true,
-   "topic": "Physics: session in progress.",
-   "refs": []
+   "end_min": 940,
+   "minutes": 65,
+   "in_progress": false,
+   "topic": "Physics final prep, unit 5: incident, reflected, transmitted waves; junction conditions.",
+   "refs": [
+    "reading"
+   ]
   }
  ],
  "assignments": [
