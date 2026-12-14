@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:37:31+00:00",
+ "updated": "2026-12-14T02:06:48+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2691,7 +2691,18 @@
    "time": null,
    "class": "Physics III",
    "title": "Final review session 2, Pupin 215",
-   "detail": "Final review session 2, Pupin 215 (from the 12/10 review class). Exam date to confirm.",
+   "detail": "Final review session 2, Pupin 215 (from the 12/10 review class). The final is Thu 12/17, 12–3 PM.",
+   "done": false,
+   "source": "hand",
+   "key": "",
+   "about": ""
+  },
+  {
+   "due": "2026-12-17",
+   "time": null,
+   "class": "Physics III",
+   "title": "Final exam",
+   "detail": "Final exam (your first final; confirmed from his calendar, 12/13).",
    "done": false,
    "source": "hand",
    "key": "",
