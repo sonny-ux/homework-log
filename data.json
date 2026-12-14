@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:15:51+00:00",
+ "updated": "2026-12-14T05:16:05+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2215,8 +2215,8 @@
    "start": "12:15 AM",
    "end": "now",
    "start_min": 15,
-   "end_min": 15,
-   "minutes": 0,
+   "end_min": 16,
+   "minutes": 1,
    "in_progress": true,
    "topic": "Philosophy of Science: session in progress.",
    "refs": []
