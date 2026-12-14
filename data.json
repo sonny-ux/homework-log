@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:09:35+00:00",
+ "updated": "2026-12-14T02:12:31+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2713,7 +2713,7 @@
    "time": null,
    "class": "Phil of Sci",
    "title": "Final exam",
-   "detail": "Final exam (Mathematics Building; times read from the calendar layout; format to confirm).",
+   "detail": "Final exam (Mathematics Building; times read from the calendar layout; a few essay questions, open book, per you 12/13).",
    "done": false,
    "source": "hand",
    "key": "",
@@ -2740,8 +2740,7 @@
    ],
    "carry": [
     "Physics: finish Problem 1 (steps 9–10) and Problem 3",
-    "Lit Study Paper 4: due date to confirm; Hamlet voice and the statement left",
-    "Phil of Sci final: format to confirm (essay questions? closed book?)"
+    "Lit Study Paper 4: due date to confirm; Hamlet voice and the statement left"
    ]
   },
   "days": [
@@ -2802,7 +2801,7 @@
     "plan": [
      "Morning (~1 h, light) · the Final tab formula sheet (#fs-final) and the seven tutorial formula sheets, expressions only: say what each one is for",
      "Eat; get there early",
-     "Evening, after the exam: rest. Optional 30 min: Phil of Sci, list what you remember from each syllabus unit (a blank-page check before Friday)"
+     "Evening, after the exam: rest. Optional 30 min: Phil of Sci, list the likely essay questions, one per syllabus unit (what has the course kept asking?)"
     ],
     "goal": "Physics final"
    },
@@ -2810,32 +2809,34 @@
     "date": "2026-12-18",
     "classes": [],
     "plan": [
-     "Phil of Sci block 1 (~1.5 h) · Explanation (weeks 1–2): Hempel, Laws and their role in explanation; the deductive-nomological model, its conditions, the standard counterexamples (flagpole, barometer)",
-     "Phil of Sci block 2 (~1.5 h) · Laws, counterfactuals, causation (weeks 3–5): Maudlin, Russell, Lewis; what makes a law a law; counterfactual analysis of causation",
+     "Phil of Sci block 1 (~1.5 h) · Explanation (weeks 1–2), Hempel: write the unit's page of the open-book binder: the question; the deductive-nomological model and its conditions; the counterexamples (flagpole, barometer); page numbers for the key passages",
+     "Phil of Sci block 2 (~1.5 h) · Laws, counterfactuals, causation (weeks 3–5), Maudlin, Russell, Lewis: the same page: what makes a law a law; Lewis's counterfactual analysis and its objections; Russell against cause; page numbers",
+     "Phil of Sci (~30 min) · one practice essay plan: a thesis and three paragraph points for a question on explanation or laws",
      "Topology (~1 h) · Chunk 3, products, metrics, quotients (§15, §19–22): product vs box topology, metric topology, quotient maps"
     ],
-    "goal": "Phil of Sci units 1–2; Topology chunk 3"
+    "goal": "Binder pages for units 1–2; one essay plan; Topology chunk 3"
    },
    {
     "date": "2026-12-19",
     "classes": [],
     "plan": [
-     "Phil of Sci block 1 (~1.5 h) · Induction and confirmation (weeks 6–8): Hume's problem; Hempel's Studies in the Logic of Confirmation and the raven paradox; Goodman's new riddle (grue) and projectibility; Popper (from Paper 2)",
-     "Phil of Sci block 2 (~1.5 h) · The cognitive status of theories (weeks 9–11): Mach, Russell, Carnap, Quine, van Fraassen; realism vs empiricism; theoretical terms; underdetermination",
+     "Phil of Sci block 1 (~1.5 h) · Induction and confirmation (weeks 6–8): binder page: Hume's problem; Hempel's confirmation and the raven paradox; Goodman's new riddle (grue) and projectibility; Popper (reuse Paper 2's notes); page numbers in Fact, Fiction, and Forecast",
+     "Phil of Sci block 2 (~1.5 h) · The cognitive status of theories (weeks 9–11): binder page: Mach, Russell, Carnap, Quine, van Fraassen; realism vs empiricism; theoretical terms; underdetermination",
+     "Phil of Sci (~45 min) · one timed practice essay (~40 min) on induction, written with the books open, as on the day",
      "Topology (~1 h) · Chunk 4, connectedness (§23–25): connected, path connected, components; cut-point arguments"
     ],
-    "goal": "Phil of Sci units 3–4; Topology chunk 4"
+    "goal": "Binder pages for units 3–4; one timed essay; Topology chunk 4"
    },
    {
     "date": "2026-12-20",
     "classes": [],
     "plan": [
-     "Phil of Sci block 1 (~1 h) · Reduction (week 12): Fodor, The Special Sciences; multiple realizability",
-     "Phil of Sci block 2 (~1 h) · Kuhn and the critiques of science (week 13): paradigms, normal science, incommensurability",
-     "Phil of Sci block 3 (~1.5 h) · whole course from memory: for each unit, the question, the main positions, one objection each; then check against notes",
+     "Phil of Sci block 1 (~1 h) · Reduction (week 12), Fodor, The Special Sciences; and Kuhn and the critiques (week 13): binder pages",
+     "Phil of Sci block 2 (~1.5 h) · essay plans for the likely questions: for each, a thesis, the readings it uses (with pages), the strongest objection and a reply. Open book rewards a clear argument and quick page-finding, not memory",
+     "Phil of Sci block 3 (~30 min) · make the binder findable: a one-page index (unit → reading → page) and tabs or bookmarks in the books",
      "Topology (~1 h) · Chunk 5, compactness (§26–27, §29): open covers, compact subsets of ℝⁿ, local compactness, one-point compactification"
     ],
-    "goal": "Phil of Sci all units reviewed; Topology chunk 5"
+    "goal": "Binder complete with index; essay plans for the likely questions; Topology chunk 5"
    },
    {
     "date": "2026-12-21",
@@ -2843,7 +2844,7 @@
      "PHIL OF SCI FINAL ~12–3 PM (Mathematics Building)"
     ],
     "plan": [
-     "Morning (~45 min, light) · the one-page outline from Sunday: each unit's question and positions",
+     "Morning (~45 min, light) · read the essay plans once; pack the books, the binder pages and the index (open book)",
      "Evening (~1.5 h) · Topology chunk 6, function spaces and homotopy (§46, §51–52): compact-open topology, path homotopy, concatenation, π₁; countability (§30)"
     ],
     "goal": "Phil of Sci final; Topology chunk 6"
