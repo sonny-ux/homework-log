@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:45:43+00:00",
+ "updated": "2026-12-14T01:37:31+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2665,7 +2665,7 @@
    "time": "9:00 AM",
    "class": "Physics III",
    "title": "Problem Set 11",
-   "detail": "Problem Set 11 (25 pts, Gradescope, one merged PDF with problems tagged, written reasoning; one problem: quantum particle in a 1D infinite box: (a) solve the time-independent Schrödinger equation for the allowed energies, (b) the wavefunctions, (c) normalization factor, (d) probability of finding the ground state between a/2 and 3a/4; PDF: School/Problem Set 11 (Physics III) - assignment.pdf). Problem page in the Waves Guide (#p/ps11-1).",
+   "detail": "Problem Set 11 (25 pts, Gradescope, one merged PDF with problems tagged, written reasoning; one problem: quantum particle in a 1D infinite box: (a) solve the time-independent Schrödinger equation for the allowed energies, (b) the wavefunctions, (c) normalization factor, (d) probability of finding the ground state between a/2 and 3a/4; PDF: School/Problem Set 11 (Physics III) - assignment.pdf). Problem page in the Waves Guide (#p/ps11-1). Finished (you reported Sun 12/13, 8:37 PM; submission not yet confirmed).",
    "done": false,
    "source": "hand",
    "key": "problem set 11",
@@ -2677,8 +2677,13 @@
      "(c) normalization",
      "(d) probability a/2 to 3a/4"
     ],
-    "done": [],
-    "note": "Due Sun 12/13, 9:00 AM. Worked in the Waves Guide (#p/ps11-1); read the Quantum tab first. Not started."
+    "done": [
+     "(a) allowed energies",
+     "(b) wavefunctions",
+     "(c) normalization",
+     "(d) probability a/2 to 3a/4"
+    ],
+    "note": "Finished (reported Sun 12/13, 8:37 PM); submission not yet confirmed."
    }
   },
   {
