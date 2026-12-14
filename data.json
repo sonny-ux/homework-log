@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:15:15+00:00",
+ "updated": "2026-12-14T05:15:51+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2196,12 +2196,29 @@
    "week": "2026-12-13",
    "class": "Topology",
    "start": "9:14 PM",
-   "end": "now",
+   "end": "12:15 AM",
    "start_min": 1274,
-   "end_min": 1274,
+   "end_min": 1440,
+   "minutes": 166,
+   "in_progress": false,
+   "topic": "Topology final prep: problem lessons, one per problem, staged by part; lighter cards.",
+   "refs": [
+    "homework 12",
+    "homework 11"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "day": "Mon",
+   "week": "2026-12-13",
+   "class": "Phil of Sci",
+   "start": "12:15 AM",
+   "end": "now",
+   "start_min": 15,
+   "end_min": 15,
    "minutes": 0,
    "in_progress": true,
-   "topic": "Topology: session in progress.",
+   "topic": "Philosophy of Science: session in progress.",
    "refs": []
   }
  ],
