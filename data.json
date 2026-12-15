@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:53:25+00:00",
+ "updated": "2026-12-15T01:32:01+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2252,6 +2252,20 @@
    "minutes": 51,
    "in_progress": false,
    "topic": "Physics final prep, P4 cards: waveform on each side, deriving r and t.",
+   "refs": []
+  },
+  {
+   "date": "2026-12-14",
+   "day": "Mon",
+   "week": "2026-12-13",
+   "class": "Physics III",
+   "start": "8:31 PM",
+   "end": "now",
+   "start_min": 1231,
+   "end_min": 1232,
+   "minutes": 1,
+   "in_progress": true,
+   "topic": "Physics final prep: session in progress.",
    "refs": []
   }
  ],
