@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:43:04+00:00",
+ "updated": "2026-12-15T06:20:19+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2274,12 +2274,12 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "11:43 PM",
-   "end": "now",
+   "end": "1:20 AM",
    "start_min": 1423,
-   "end_min": 1423,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Physics final prep: session in progress.",
+   "end_min": 1440,
+   "minutes": 17,
+   "in_progress": false,
+   "topic": "Physics final prep, card tutorials (away from the chat).",
    "refs": []
   }
  ],
