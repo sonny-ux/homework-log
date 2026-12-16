@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:14:57+00:00",
+ "updated": "2026-12-16T23:49:54+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2318,8 +2318,8 @@
    "start": "6:14 PM",
    "end": "now",
    "start_min": 1094,
-   "end_min": 1094,
-   "minutes": 0,
+   "end_min": 1129,
+   "minutes": 35,
    "in_progress": true,
    "topic": "Physics final push: P2, P5, P6, P7 tutorials, then the practice final.",
    "refs": []
