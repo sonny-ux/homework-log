@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:59:04+00:00",
+ "updated": "2026-12-17T04:16:15+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2336,6 +2336,20 @@
    "minutes": 148,
    "in_progress": false,
    "topic": "Physics final push, P5: slit family tree, adding the waves, amplitude, intensity, missing orders.",
+   "refs": []
+  },
+  {
+   "date": "2026-12-16",
+   "day": "Wed",
+   "week": "2026-12-13",
+   "class": "Physics III",
+   "start": "11:16 PM",
+   "end": "now",
+   "start_min": 1396,
+   "end_min": 1396,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Physics final push, P5 continued: path difference; then P6, P7.",
    "refs": []
   }
  ],
