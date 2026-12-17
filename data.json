@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:32:01+00:00",
+ "updated": "2026-12-17T04:32:26+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2344,11 +2344,11 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "11:16 PM",
-   "end": "11:31 PM",
+   "end": "now",
    "start_min": 1396,
-   "end_min": 1411,
-   "minutes": 15,
-   "in_progress": false,
+   "end_min": 1412,
+   "minutes": 16,
+   "in_progress": true,
    "topic": "Physics final push, P5: path difference; situation trees for every final problem.",
    "refs": []
   }
