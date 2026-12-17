@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:20:08+00:00",
+ "updated": "2026-12-17T09:51:46+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2360,8 +2360,8 @@
    "start": "1:04 AM",
    "end": "now",
    "start_min": 64,
-   "end_min": 260,
-   "minutes": 196,
+   "end_min": 291,
+   "minutes": 227,
    "in_progress": true,
    "topic": "Physics final push, night before the final.",
    "refs": []
