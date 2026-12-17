@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:16:15+00:00",
+ "updated": "2026-12-17T04:31:35+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2346,8 +2346,8 @@
    "start": "11:16 PM",
    "end": "now",
    "start_min": 1396,
-   "end_min": 1396,
-   "minutes": 0,
+   "end_min": 1411,
+   "minutes": 15,
    "in_progress": true,
    "topic": "Physics final push, P5 continued: path difference; then P6, P7.",
    "refs": []
