@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:34:05+00:00",
+ "updated": "2026-12-17T03:41:03+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2332,8 +2332,8 @@
    "start": "8:30 PM",
    "end": "now",
    "start_min": 1230,
-   "end_min": 1354,
-   "minutes": 124,
+   "end_min": 1361,
+   "minutes": 131,
    "in_progress": true,
    "topic": "Physics final push: P2 mode energies, then P5–P7 and the practice final.",
    "refs": []
