@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:07:26+00:00",
+ "updated": "2026-12-17T01:30:24+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2322,6 +2322,20 @@
    "minutes": 113,
    "in_progress": false,
    "topic": "Physics final push, P2: A_n for the held string worked himself; missing modes.",
+   "refs": []
+  },
+  {
+   "date": "2026-12-16",
+   "day": "Wed",
+   "week": "2026-12-13",
+   "class": "Physics III",
+   "start": "8:30 PM",
+   "end": "now",
+   "start_min": 1230,
+   "end_min": 1230,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Physics final push: P2 mode energies, then P5–P7 and the practice final.",
    "refs": []
   }
  ],
