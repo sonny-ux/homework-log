@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:05:42+00:00",
+ "updated": "2026-12-18T21:08:28+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2364,6 +2364,20 @@
    "minutes": 0,
    "in_progress": true,
    "topic": "Physics final push, night before the final.",
+   "refs": []
+  },
+  {
+   "date": "2026-12-18",
+   "day": "Fri",
+   "week": "2026-12-13",
+   "class": "Topology",
+   "start": "3:58 PM",
+   "end": "now",
+   "start_min": 958,
+   "end_min": 968,
+   "minutes": 10,
+   "in_progress": true,
+   "topic": "Topology final prep.",
    "refs": []
   }
  ],
