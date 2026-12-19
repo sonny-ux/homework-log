@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:32:41+00:00",
+ "updated": "2026-12-19T06:02:39+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2388,12 +2388,26 @@
    "week": "2026-12-13",
    "class": "Topology",
    "start": "7:32 PM",
-   "end": "now",
+   "end": "7:40 PM",
    "start_min": 1172,
-   "end_min": 1172,
-   "minutes": 0,
+   "end_min": 1180,
+   "minutes": 8,
+   "in_progress": false,
+   "topic": "Topology final prep (brief).",
+   "refs": []
+  },
+  {
+   "date": "2026-12-19",
+   "day": "Sat",
+   "week": "2026-12-13",
+   "class": "Topology",
+   "start": "12:37 AM",
+   "end": "now",
+   "start_min": 37,
+   "end_min": 62,
+   "minutes": 25,
    "in_progress": true,
-   "topic": "Topology final prep, continued.",
+   "topic": "Topology final prep.",
    "refs": []
   }
  ],
