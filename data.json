@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:34:20+00:00",
+ "updated": "2026-12-19T22:54:35+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2404,8 +2404,8 @@
    "start": "12:37 AM",
    "end": "now",
    "start_min": 37,
-   "end_min": 1054,
-   "minutes": 1017,
+   "end_min": 1074,
+   "minutes": 1037,
    "in_progress": true,
    "topic": "Topology final prep.",
    "refs": []
@@ -2418,8 +2418,8 @@
    "start": "3:33 PM",
    "end": "now",
    "start_min": 933,
-   "end_min": 1054,
-   "minutes": 121,
+   "end_min": 1074,
+   "minutes": 141,
    "in_progress": true,
    "topic": "Topology final prep: HW10 Q2 (one-point compactification).",
    "refs": [
