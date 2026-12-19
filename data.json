@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:38:00+00:00",
+ "updated": "2026-12-19T23:38:17+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2023,6 +2023,20 @@
    "minutes": 98,
    "in_progress": false,
    "topic": "Philosophy of Science (worked off chat).",
+   "refs": []
+  },
+  {
+   "date": "2026-12-19",
+   "day": "Sat",
+   "week": "2026-12-13",
+   "class": "Topology",
+   "start": "6:30 PM",
+   "end": "7:00 PM",
+   "start_min": 1110,
+   "end_min": 1140,
+   "minutes": 30,
+   "in_progress": false,
+   "topic": "Topology final prep, continued (planned 6:30–7:00).",
    "refs": []
   },
   {
