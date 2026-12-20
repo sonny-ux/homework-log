@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:05:08+00:00",
+ "updated": "2026-12-20T23:05:31+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2062,12 +2062,12 @@
    "week": "2026-12-20",
    "class": "Topology",
    "start": "3:58 PM",
-   "end": "now",
+   "end": "6:05 PM",
    "start_min": 958,
    "end_min": 1085,
    "minutes": 127,
-   "in_progress": true,
-   "topic": "Topology final prep.",
+   "in_progress": false,
+   "topic": "Topology practice final Part 2: Q1 compactness, Q2(a) f(X) compact; proofs checked.",
    "refs": []
   },
   {
