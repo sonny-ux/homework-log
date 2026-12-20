@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:28:56+00:00",
+ "updated": "2026-12-20T08:30:43+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2047,8 +2047,8 @@
    "start": "1:02 AM",
    "end": "now",
    "start_min": 62,
-   "end_min": 208,
-   "minutes": 146,
+   "end_min": 210,
+   "minutes": 148,
    "in_progress": true,
    "topic": "Topology final prep, resumed.",
    "refs": [
