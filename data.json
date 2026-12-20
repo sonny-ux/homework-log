@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:16:06+00:00",
+ "updated": "2026-12-20T10:25:02+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2389,11 +2389,11 @@
    "week": "2026-12-13",
    "class": "Physics III",
    "start": "1:04 AM",
-   "end": "now",
+   "end": "1:04 AM",
    "start_min": 64,
-   "end_min": 64,
-   "minutes": 0,
-   "in_progress": true,
+   "end_min": 1440,
+   "minutes": 1376,
+   "in_progress": false,
    "topic": "Physics final push, night before the final.",
    "refs": []
   },
@@ -2433,11 +2433,11 @@
    "week": "2026-12-13",
    "class": "Topology",
    "start": "12:37 AM",
-   "end": "now",
+   "end": "12:37 AM",
    "start_min": 37,
-   "end_min": 37,
-   "minutes": 0,
-   "in_progress": true,
+   "end_min": 1440,
+   "minutes": 1403,
+   "in_progress": false,
    "topic": "Topology final prep.",
    "refs": []
   },
