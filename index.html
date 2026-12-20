@@ -873,6 +873,14 @@ function renderPlan(){
     var share = late ? left : left / Math.max(1, daysLeft + (a.time && /PM/.test(a.time) ? 1 : 0));
     return {a:a, left:left, daysLeft:daysLeft, late:late, today: Math.round(Math.min(left, Math.max(share, 30))/15)*15};
   }).filter(function(x){ return x.left > 10; });
+  // predicted work with no homework estimate: an upcoming exam (or other hand-added item) needs prep time, more as it gets close.
+  // Confirmed items are the ones Jackson adds to the assignment list himself; this keeps Next up from going empty before exams.
+  DATA.assignments.filter(function(a){ return !a.done && !a.key && parse(a.due) >= td && Math.round((parse(a.due) - td)/864e5) <= 14 && !/review session|lecture|class\b/i.test(a.title); }).forEach(function(a){
+    var dl = Math.round((parse(a.due) - td)/864e5), exam = /final|midterm|exam|quiz/i.test(a.title);
+    var m = exam ? (dl <= 1 ? 180 : dl <= 2 ? 150 : dl <= 4 ? 90 : dl <= 7 ? 60 : 30) : (dl <= 1 ? 90 : 45);
+    var when = DAYS[parse(a.due).getDay()] + ' ' + MON[parse(a.due).getMonth()] + ' ' + parse(a.due).getDate() + (a.time ? ' ' + a.time : '');
+    var b = {}; for (var k in a) b[k] = a[k]; b.title = exam ? a['class'] + ' ' + a.title.toLowerCase() + ' prep' : a.title;
+    items.push({a: b, left: m, daysLeft: dl, late: false, today: m, pred: true, why: (exam ? 'exam ' : 'due ') + when + ' · ' + (dl === 0 ? 'today' : dl === 1 ? 'tomorrow' : 'in ' + dl + ' days') + ' · suggested from your list'}); });
   // of several late assignments in one class, only the oldest is planned; the rest wait their turn
   items = items.filter(function(x){ return !x.late || !items.some(function(y){ return y !== x && y.late && y.a['class'] === x.a['class'] && y.daysLeft < x.daysLeft; }); });
   // due today first (it closes soonest), then anything late, then by days left
@@ -889,7 +897,7 @@ function renderPlan(){
     if (ed <= 10) tips.push(esc(exam['class']) + ' ' + esc(exam.title) + ' is in ' + ed + ' days' + (seen ? '' : ', with no ' + esc(exam['class']) + ' study in the last week') + '; working its homework counts as review.'); }
   var lastNight = by[iso(addDays(td, -1))]; if (lastNight && lastNight.last >= 1440 + 120) tips.push('Last night ran until ' + clk(lastNight.last) + '; starting earlier today would leave the hard parts for when you are freshest.');
   el('plan').innerHTML = plan.map(function(p, i){
-    var a = p.x.a, why = p.x.late ? 'past due; finish first' : p.x.daysLeft === 0 ? 'due today' : p.x.daysLeft === 1 ? 'due tomorrow' + (a.time ? ' ' + a.time.replace(':00','') : '') : 'due ' + DAYS[parse(a.due).getDay()] + ' · about ' + hm(Math.round(p.x.left)) + ' left';
+    var a = p.x.a, why = p.x.why ? p.x.why : p.x.late ? 'past due; finish first' : p.x.daysLeft === 0 ? 'due today' : p.x.daysLeft === 1 ? 'due tomorrow' + (a.time ? ' ' + a.time.replace(':00','') : '') : 'due ' + DAYS[parse(a.due).getDay()] + ' · about ' + hm(Math.round(p.x.left)) + ' left';
     return '<div class="pl" data-day="' + a.due + '"><span class="pn">' + (i+1) + '</span><i class="' + cls(a['class']) + '"></i><div><b>' + esc(a.title) + '</b> <small>' + esc(a['class']) + '</small><p>' + why + '</p>' + progHtml(a) + '</div><div class="pm">' + hm(Math.round(p.m)) + '</div></div>';
   }).join('') + (tips.length ? tips.map(function(t){ return '<p class="tip">' + t + '</p>'; }).join('') : '');
 }
@@ -925,7 +933,7 @@ function renderHome(){
     strip += '<div class="sd' + (d === t ? ' now' : '') + '" data-day="' + d + '">' + segs + '<span>' + DAYS[i].charAt(0) + '</span><em>' + (m ? hm(m) : '') + '</em></div>'; }
   var open = DATA.assignments.filter(function(a){ return !a.done && a.due >= t; }).slice(0, 3);
   var due = open.map(function(a){ var n = Math.round((parse(a.due) - today)/864e5);
-    return '<div class="dl" data-day="' + a.due + '"><i class="' + cls(a['class']) + '"></i><span>' + esc(abbr(a.title)) + '</span><b>' + (n === 0 ? 'today' : n === 1 ? 'tmrw' : n + 'd') + '</b></div>'; }).join('');
+    return '<div class="dl" data-day="' + a.due + '"><i class="' + cls(a['class']) + '"></i><span>' + esc(/^(final|midterm)/i.test(a.title) ? a['class'] + ' ' + a.title.toLowerCase().replace(' exam', '') : abbr(a.title)) + '</span><b>' + (n === 0 ? 'today' : n === 1 ? 'tmrw' : n + 'd') + '</b></div>'; }).join('');
   var next = el('plan').querySelector('.pl'), nextHtml = next ? next.querySelector('b').textContent + ' <small>' + next.querySelector('.pm').textContent + '</small>' : 'Nothing pressing';
   var hl = el('hl').textContent.replace(/^Highlight/, '');
   // the week strip also shows homework due on each day
@@ -1231,7 +1239,7 @@ document.querySelectorAll('nav.seg a').forEach(function(a){
   window.addEventListener('scroll', onScroll, {passive:true}); window.addEventListener('load', onScroll);
 })();
 
-var APP_BUILD = "2045c68d9a";
+var APP_BUILD = "4850ee4366";
 window.checkBuild = function(){
   if (APP_BUILD === "dev") return;
   fetch('index.html?check=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(t){
