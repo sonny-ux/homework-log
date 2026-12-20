@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:13:16+00:00",
+ "updated": "2026-12-20T10:16:06+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2045,12 +2045,12 @@
    "week": "2026-12-20",
    "class": "Topology",
    "start": "1:02 AM",
-   "end": "now",
+   "end": "5:15 AM",
    "start_min": 62,
-   "end_min": 313,
-   "minutes": 251,
-   "in_progress": true,
-   "topic": "Topology final prep, resumed.",
+   "end_min": 315,
+   "minutes": 253,
+   "in_progress": false,
+   "topic": "Topology final prep: cofinite topology, bases; guide rebuilt",
    "refs": [
     "homework 2",
     "midterm 1"
