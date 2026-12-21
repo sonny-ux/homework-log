@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:47:49+00:00",
+ "updated": "2026-12-21T02:57:17+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2078,8 +2078,8 @@
    "start": "7:32 PM",
    "end": "now",
    "start_min": 1172,
-   "end_min": 1307,
-   "minutes": 135,
+   "end_min": 1317,
+   "minutes": 145,
    "in_progress": true,
    "topic": "Phil of Sci final prep.",
    "refs": []
