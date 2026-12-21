@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:32:13+00:00",
+ "updated": "2026-12-21T21:33:19+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2087,20 +2087,34 @@
    ]
   },
   {
-   "date": "2026-12-20",
-   "day": "Sun",
+   "date": "2026-12-21",
+   "day": "Mon",
    "week": "2026-12-20",
    "class": "Phil of Sci",
-   "start": "10:40 PM",
+   "start": "12:00 AM",
    "end": "4:00 AM",
-   "start_min": 1360,
-   "end_min": 1440,
-   "minutes": 80,
+   "start_min": 0,
+   "end_min": 240,
+   "minutes": 240,
    "in_progress": false,
    "topic": "Phil of Sci final prep: Obsidian study vault, positions on Hempel's DN.",
    "refs": [
     "reading"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "day": "Sun",
+   "week": "2026-12-20",
+   "class": "Phil of Sci",
+   "start": "10:40 PM",
+   "end": "12:00 AM",
+   "start_min": 1360,
+   "end_min": 1440,
+   "minutes": 80,
+   "in_progress": false,
+   "topic": "Phil of Sci final prep: Q&A lecture notes; Obsidian vault begun.",
+   "refs": []
   },
   {
    "date": "2026-12-12",
@@ -2437,8 +2451,8 @@
    "start": "1:04 AM",
    "end": "1:04 AM",
    "start_min": 64,
-   "end_min": 1440,
-   "minutes": 1376,
+   "end_min": 64,
+   "minutes": 0,
    "in_progress": false,
    "topic": "Physics final push, night before the final.",
    "refs": []
@@ -2481,8 +2495,8 @@
    "start": "12:37 AM",
    "end": "12:37 AM",
    "start_min": 37,
-   "end_min": 1440,
-   "minutes": 1403,
+   "end_min": 37,
+   "minutes": 0,
    "in_progress": false,
    "topic": "Topology final prep.",
    "refs": []
@@ -3015,8 +3029,8 @@
    "time": null,
    "class": "Physics III",
    "title": "Final exam",
-   "detail": "Final exam (your first final; confirmed from his calendar, 12/13).",
-   "done": false,
+   "detail": "Final exam (your first final; confirmed from his calendar, 12/13). Taken Thu 12/17.",
+   "done": true,
    "source": "hand",
    "key": "",
    "about": ""
@@ -3025,9 +3039,9 @@
    "due": "2026-12-21",
    "time": null,
    "class": "Phil of Sci",
-   "title": "Final exam: remote; questions emailed at noon; submit on CourseWorks",
-   "detail": "Final exam: remote; questions emailed at noon; submit on CourseWorks (Assignment 3: FINAL EXAM) by 3:00 PM; open book, open notes (professor's email, confirmed 12/20). About 7 questions, answer 3 or 4 long-form, in the style of the paper prompts (you, 12/20).",
-   "done": false,
+   "title": "Final exam Taken Mon 12/21",
+   "detail": "Final exam Taken Mon 12/21. Remote; questions emailed at noon; submit on CourseWorks (Assignment 3: FINAL EXAM) by 3:00 PM; open book, open notes (professor's email, confirmed 12/20). About 7 questions, answer 3 or 4 long-form, in the style of the paper prompts (you, 12/20).",
+   "done": true,
    "source": "hand",
    "key": "",
    "about": ""
