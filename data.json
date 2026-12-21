@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:57:17+00:00",
+ "updated": "2026-12-21T02:59:16+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2078,8 +2078,8 @@
    "start": "7:32 PM",
    "end": "now",
    "start_min": 1172,
-   "end_min": 1317,
-   "minutes": 145,
+   "end_min": 1319,
+   "minutes": 147,
    "in_progress": true,
    "topic": "Phil of Sci final prep.",
    "refs": []
@@ -3007,8 +3007,8 @@
    "due": "2026-12-21",
    "time": null,
    "class": "Phil of Sci",
-   "title": "Final exam",
-   "detail": "Final exam (Mathematics Building; times read from the calendar layout; a few essay questions, open book, per you 12/13).",
+   "title": "Final exam: remote; questions emailed at noon; submit on CourseWorks",
+   "detail": "Final exam: remote; questions emailed at noon; submit on CourseWorks (Assignment 3: FINAL EXAM) by 3:00 PM; open book, open notes (professor's email, confirmed 12/20). About 7 questions, answer 3 or 4 long-form, in the style of the paper prompts (you, 12/20).",
    "done": false,
    "source": "hand",
    "key": "",
