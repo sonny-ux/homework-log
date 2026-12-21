@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:05:31+00:00",
+ "updated": "2026-12-21T00:32:32+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2068,6 +2068,20 @@
    "minutes": 127,
    "in_progress": false,
    "topic": "Topology practice final Part 2: Q1 compactness, Q2(a) f(X) compact; proofs checked.",
+   "refs": []
+  },
+  {
+   "date": "2026-12-20",
+   "day": "Sun",
+   "week": "2026-12-20",
+   "class": "Phil of Sci",
+   "start": "7:32 PM",
+   "end": "now",
+   "start_min": 1172,
+   "end_min": 1172,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Phil of Sci final prep.",
    "refs": []
   },
   {
