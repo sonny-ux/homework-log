@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:16:15+00:00",
+ "updated": "2026-12-22T23:16:43+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2168,12 +2168,12 @@
    "week": "2026-12-20",
    "class": "Topology",
    "start": "2:44 PM",
-   "end": "now",
+   "end": "6:16 PM",
    "start_min": 884,
    "end_min": 1096,
    "minutes": 212,
-   "in_progress": true,
-   "topic": "Topology final prep, the day before the final.",
+   "in_progress": false,
+   "topic": "Topology final prep: the tube lemma.",
    "refs": []
   },
   {
