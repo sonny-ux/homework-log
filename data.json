@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:58:26+00:00",
+ "updated": "2026-12-22T19:58:41+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2152,10 +2152,10 @@
    "week": "2026-12-20",
    "class": "Lit Study",
    "start": "7:20 PM",
-   "end": "10:00 PM",
+   "end": "9:30 PM",
    "start_min": 1160,
-   "end_min": 1320,
-   "minutes": 160,
+   "end_min": 1290,
+   "minutes": 130,
    "in_progress": false,
    "topic": "Lit Study: Paper 4 essay.",
    "refs": [
