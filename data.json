@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:33:19+00:00",
+ "updated": "2026-12-22T00:20:27+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2144,6 +2144,22 @@
    "topic": "Physics final prep: unit 1; k/m, ω, differential equations; new guide pages.",
    "refs": [
     "reading"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "day": "Mon",
+   "week": "2026-12-20",
+   "class": "Lit Study",
+   "start": "7:20 PM",
+   "end": "now",
+   "start_min": 1160,
+   "end_min": 1160,
+   "minutes": 0,
+   "in_progress": true,
+   "topic": "Lit Study: Paper 4 essay.",
+   "refs": [
+    "paper 4"
    ]
   },
   {
