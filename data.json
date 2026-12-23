@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:39:26+00:00",
+ "updated": "2026-12-23T07:30:56+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2182,13 +2182,17 @@
    "week": "2026-12-20",
    "class": "Topology",
    "start": "7:08 PM",
-   "end": "now",
+   "end": "2:30 AM",
    "start_min": 1148,
-   "end_min": 1148,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Topology final prep, resumed.",
-   "refs": []
+   "end_min": 1440,
+   "minutes": 292,
+   "in_progress": false,
+   "topic": "Topology final prep: practice finals, compact-open topology, path homotopy, tube lemma.",
+   "refs": [
+    "homework 8",
+    "homework 9",
+    "homework 10"
+   ]
   },
   {
    "date": "2026-12-12",
