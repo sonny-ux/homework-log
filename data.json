@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:09:10+00:00",
+ "updated": "2026-12-23T21:48:34+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2202,8 +2202,8 @@
    "start": "1:08 PM",
    "end": "now",
    "start_min": 788,
-   "end_min": 789,
-   "minutes": 1,
+   "end_min": 1008,
+   "minutes": 220,
    "in_progress": true,
    "topic": "Lit Study.",
    "refs": []
