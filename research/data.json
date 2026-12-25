@@ -1,0 +1,1153 @@
+{
+"updated": "2026-12-25T14:51:43-05:00",
+"sessions": [
+{
+"date": "2026-07-02",
+"week": "2026-06-29",
+"start": "5:55 AM",
+"end": null,
+"start_min": 355,
+"minutes": 180,
+"running": false,
+"est": true,
+"topic": "First session. Pivot to anomaly detection.",
+"threads": [
+"science"
+],
+"with": []
+},
+{
+"date": "2026-07-02",
+"week": "2026-06-29",
+"start": "4:55 PM",
+"end": "7:40 PM",
+"start_min": 1015,
+"minutes": 165,
+"running": false,
+"est": false,
+"topic": "Working title: Discovery. Data and bodies. Ryoji Ikeda.",
+"threads": [
+"making"
+],
+"with": [
+"Ikeda"
+]
+},
+{
+"date": "2026-07-03",
+"week": "2026-06-29",
+"start": "10:53 AM",
+"end": "2:44 PM",
+"start_min": 653,
+"minutes": 231,
+"running": false,
+"est": false,
+"topic": "Sound and music as medium. Rhizome, liminality.",
+"threads": [
+"poetry",
+"difference"
+],
+"with": [
+"Keats",
+"Deleuze"
+]
+},
+{
+"date": "2026-07-06",
+"week": "2026-07-06",
+"start": "6:30 PM",
+"end": "7:43 PM",
+"start_min": 1110,
+"minutes": 73,
+"running": false,
+"est": false,
+"topic": "Scope. First idea of a dark-matter epistemology.",
+"threads": [
+"science"
+],
+"with": []
+},
+{
+"date": "2026-07-07",
+"week": "2026-07-06",
+"start": "5:14 PM",
+"end": "7:44 PM",
+"start_min": 1034,
+"minutes": 150,
+"running": false,
+"est": false,
+"topic": "Core philosophical positions take shape.",
+"threads": [
+"science"
+],
+"with": []
+},
+{
+"date": "2026-07-09",
+"week": "2026-07-06",
+"start": "11:28 AM",
+"end": "2:11 PM",
+"start_min": 688,
+"minutes": 163,
+"running": false,
+"est": false,
+"topic": "A Thousand Plateaus begun. Gradient epistemology.",
+"threads": [
+"difference",
+"science"
+],
+"with": [
+"Deleuze"
+]
+},
+{
+"date": "2026-07-10",
+"week": "2026-07-06",
+"start": "4:03 PM",
+"end": "7:58 PM",
+"start_min": 963,
+"minutes": 196,
+"running": false,
+"est": false,
+"topic": "Reading list, Obsidian. Enquiry §IV.",
+"threads": [
+"science",
+"making"
+],
+"with": [
+"Hume"
+]
+},
+{
+"date": "2026-07-10",
+"week": "2026-07-06",
+"start": "9:42 PM",
+"end": "11:10 PM",
+"start_min": 1302,
+"minutes": 88,
+"running": false,
+"est": false,
+"topic": "Enquiry §V, §XII. Peirce in context.",
+"threads": [
+"science"
+],
+"with": [
+"Hume",
+"Peirce"
+]
+},
+{
+"date": "2026-07-11",
+"week": "2026-07-06",
+"start": "2:28 PM",
+"end": "6:16 PM",
+"start_min": 868,
+"minutes": 228,
+"running": false,
+"est": true,
+"topic": "Enquiry §V, §VII, §XII. Foundations of mathematics.",
+"threads": [
+"science",
+"math",
+"difference"
+],
+"with": [
+"Hume",
+"Derrida",
+"Peirce"
+]
+},
+{
+"date": "2026-07-12",
+"week": "2026-07-06",
+"start": "3:00 AM",
+"end": "4:20 AM",
+"start_min": 180,
+"minutes": 80,
+"running": false,
+"est": false,
+"topic": "Mathematical frameworks for anomaly.",
+"threads": [
+"math"
+],
+"with": []
+},
+{
+"date": "2026-07-12",
+"week": "2026-07-06",
+"start": "3:40 PM",
+"end": "5:03 PM",
+"start_min": 940,
+"minutes": 83,
+"running": false,
+"est": false,
+"topic": "Peirce and Darwin. Birth of the Clinic, ch. 7.",
+"threads": [
+"science"
+],
+"with": [
+"Peirce",
+"Darwin",
+"Foucault"
+]
+},
+{
+"date": "2026-07-13",
+"week": "2026-07-13",
+"start": "12:33 PM",
+"end": "12:50 PM",
+"start_min": 753,
+"minutes": 17,
+"running": false,
+"est": false,
+"topic": "Meeting preparation.",
+"threads": [
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-13",
+"week": "2026-07-13",
+"start": "2:58 PM",
+"end": "3:54 PM",
+"start_min": 898,
+"minutes": 56,
+"running": false,
+"est": false,
+"topic": "After the meeting.",
+"threads": [
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-13",
+"week": "2026-07-13",
+"start": "4:04 PM",
+"end": "4:37 PM",
+"start_min": 964,
+"minutes": 33,
+"running": false,
+"est": false,
+"topic": "Meeting debrief.",
+"threads": [
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-13",
+"week": "2026-07-13",
+"start": "6:41 PM",
+"end": "9:26 PM",
+"start_min": 1121,
+"minutes": 165,
+"running": false,
+"est": false,
+"topic": "First draft of Anomaly.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-14",
+"week": "2026-07-13",
+"start": "10:51 AM",
+"end": "12:28 PM",
+"start_min": 651,
+"minutes": 97,
+"running": false,
+"est": false,
+"topic": "Poetry reading list.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-14",
+"week": "2026-07-13",
+"start": "12:53 PM",
+"end": "3:15 PM",
+"start_min": 773,
+"minutes": 142,
+"running": false,
+"est": false,
+"topic": "Reading and writing poetry, alone.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-14",
+"week": "2026-07-13",
+"start": "5:09 PM",
+"end": "6:17 PM",
+"start_min": 1029,
+"minutes": 68,
+"running": false,
+"est": false,
+"topic": "Eidolon finished. A Place revised.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-15",
+"week": "2026-07-13",
+"start": "5:09 PM",
+"end": "8:04 PM",
+"start_min": 1029,
+"minutes": 175,
+"running": false,
+"est": false,
+"topic": "Against Method. The Structure of Scientific Revolutions.",
+"threads": [
+"science"
+],
+"with": [
+"Feyerabend",
+"Kuhn"
+]
+},
+{
+"date": "2026-07-16",
+"week": "2026-07-13",
+"start": "8:30 PM",
+"end": "11:50 PM",
+"start_min": 1230,
+"minutes": 200,
+"running": false,
+"est": true,
+"topic": "A Place proofed. Submission packet.",
+"threads": [
+"poetry",
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-16",
+"week": "2026-07-13",
+"start": "11:30 PM",
+"end": "12:00 AM",
+"start_min": 1410,
+"minutes": 30,
+"running": false,
+"est": true,
+"topic": "Solo session.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-17",
+"week": "2026-07-13",
+"start": "12:00 AM",
+"end": "5:35 AM",
+"start_min": 0,
+"minutes": 335,
+"running": false,
+"est": false,
+"topic": "Chapbook begun.",
+"threads": [
+"poetry",
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-21",
+"week": "2026-07-20",
+"start": "12:36 PM",
+"end": "11:52 PM",
+"start_min": 756,
+"minutes": 200,
+"running": false,
+"est": false,
+"topic": "Birth of the Clinic, ch. 8. Difference and Repetition, preface.",
+"threads": [
+"science",
+"difference"
+],
+"with": [
+"Foucault",
+"Deleuze"
+]
+},
+{
+"date": "2026-07-22",
+"week": "2026-07-20",
+"start": "1:40 PM",
+"end": "3:17 PM",
+"start_min": 820,
+"minutes": 97,
+"running": false,
+"est": false,
+"topic": "Difference and Repetition: repetition and generality.",
+"threads": [
+"difference"
+],
+"with": [
+"Deleuze"
+]
+},
+{
+"date": "2026-07-22",
+"week": "2026-07-20",
+"start": "11:02 PM",
+"end": "11:59 PM",
+"start_min": 1382,
+"minutes": 57,
+"running": false,
+"est": false,
+"topic": "Difference and Repetition: Kierkegaard, Nietzsche, Péguy. Différance.",
+"threads": [
+"difference"
+],
+"with": [
+"Deleuze",
+"Derrida"
+]
+},
+{
+"date": "2026-07-23",
+"week": "2026-07-20",
+"start": "3:55 PM",
+"end": "4:21 PM",
+"start_min": 955,
+"minutes": 26,
+"running": false,
+"est": false,
+"topic": "Difference and Repetition: belief in the possible.",
+"threads": [
+"difference"
+],
+"with": [
+"Deleuze"
+]
+},
+{
+"date": "2026-07-24",
+"week": "2026-07-20",
+"start": "3:56 PM",
+"end": "6:36 PM",
+"start_min": 956,
+"minutes": 160,
+"running": false,
+"est": false,
+"topic": "Bare and clothed repetition. Poetry reading list.",
+"threads": [
+"difference",
+"poetry"
+],
+"with": [
+"Deleuze"
+]
+},
+{
+"date": "2026-07-25",
+"week": "2026-07-20",
+"start": "2:07 PM",
+"end": "3:15 PM",
+"start_min": 847,
+"minutes": 68,
+"running": false,
+"est": true,
+"topic": "Content not recorded.",
+"threads": [],
+"with": []
+},
+{
+"date": "2026-07-25",
+"week": "2026-07-20",
+"start": "5:25 PM",
+"end": "6:24 PM",
+"start_min": 1045,
+"minutes": 59,
+"running": false,
+"est": false,
+"topic": "Canceled Pastoral.",
+"threads": [
+"poetry"
+],
+"with": [
+"O'Brien"
+]
+},
+{
+"date": "2026-07-25",
+"week": "2026-07-20",
+"start": "8:40 PM",
+"end": "9:36 PM",
+"start_min": 1240,
+"minutes": 56,
+"running": false,
+"est": false,
+"topic": "Turn to the Odyssey. Fragments of Secret Crossing.",
+"threads": [
+"ancients",
+"poetry"
+],
+"with": [
+"Homer"
+]
+},
+{
+"date": "2026-07-26",
+"week": "2026-07-20",
+"start": "7:32 PM",
+"end": "8:39 PM",
+"start_min": 1172,
+"minutes": 67,
+"running": false,
+"est": false,
+"topic": "Odyssey 11. Ulysses. The doctrine of the mask.",
+"threads": [
+"ancients",
+"poetry"
+],
+"with": [
+"Homer",
+"Tennyson",
+"Yeats"
+]
+},
+{
+"date": "2026-07-27",
+"week": "2026-07-27",
+"start": "3:52 PM",
+"end": "6:13 PM",
+"start_min": 952,
+"minutes": 141,
+"running": false,
+"est": false,
+"topic": "Sailing to Byzantium and its critics.",
+"threads": [
+"poetry"
+],
+"with": [
+"Yeats"
+]
+},
+{
+"date": "2026-07-27",
+"week": "2026-07-27",
+"start": "6:51 PM",
+"end": "7:41 PM",
+"start_min": 1131,
+"minutes": 50,
+"running": false,
+"est": false,
+"topic": "Brief check-in.",
+"threads": [],
+"with": []
+},
+{
+"date": "2026-07-27",
+"week": "2026-07-27",
+"start": "8:53 PM",
+"end": "11:09 PM",
+"start_min": 1253,
+"minutes": 136,
+"running": false,
+"est": false,
+"topic": "The Odysseus poem. The beggar-king.",
+"threads": [
+"ancients",
+"poetry"
+],
+"with": [
+"Homer"
+]
+},
+{
+"date": "2026-07-28",
+"week": "2026-07-27",
+"start": null,
+"end": null,
+"start_min": null,
+"minutes": 0,
+"running": false,
+"est": false,
+"topic": "Obsidian vault built.",
+"threads": [
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-28",
+"week": "2026-07-27",
+"start": "1:39 PM",
+"end": "2:36 PM",
+"start_min": 819,
+"minutes": 57,
+"running": false,
+"est": false,
+"topic": "Brief session.",
+"threads": [],
+"with": []
+},
+{
+"date": "2026-07-28",
+"week": "2026-07-27",
+"start": "3:42 PM",
+"end": "5:54 PM",
+"start_min": 942,
+"minutes": 132,
+"running": false,
+"est": false,
+"topic": "Calypso. Two new poems.",
+"threads": [
+"ancients",
+"poetry"
+],
+"with": [
+"Homer"
+]
+},
+{
+"date": "2026-07-28",
+"week": "2026-07-27",
+"start": "6:37 PM",
+"end": "7:46 PM",
+"start_min": 1117,
+"minutes": 69,
+"running": false,
+"est": false,
+"topic": "Différance, close reading.",
+"threads": [
+"difference"
+],
+"with": [
+"Derrida"
+]
+},
+{
+"date": "2026-07-28",
+"week": "2026-07-27",
+"start": "8:21 PM",
+"end": "8:32 PM",
+"start_min": 1221,
+"minutes": 11,
+"running": false,
+"est": false,
+"topic": "Writing.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-28",
+"week": "2026-07-27",
+"start": "8:53 PM",
+"end": "9:03 PM",
+"start_min": 1253,
+"minutes": 10,
+"running": false,
+"est": false,
+"topic": "Writing and reading.",
+"threads": [
+"poetry"
+],
+"with": []
+},
+{
+"date": "2026-07-29",
+"week": "2026-07-27",
+"start": "3:00 PM",
+"end": "7:37 PM",
+"start_min": 900,
+"minutes": 277,
+"running": false,
+"est": false,
+"topic": "Vault rebuilt, verbatim.",
+"threads": [
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-29",
+"week": "2026-07-27",
+"start": "8:31 PM",
+"end": "10:39 PM",
+"start_min": 1231,
+"minutes": 128,
+"running": false,
+"est": false,
+"topic": "Concepts vetted and linked.",
+"threads": [
+"making"
+],
+"with": []
+},
+{
+"date": "2026-07-29",
+"week": "2026-07-27",
+"start": "11:30 PM",
+"end": "12:00 AM",
+"start_min": 1410,
+"minutes": 30,
+"running": false,
+"est": false,
+"topic": "The Fixation of Belief begun.",
+"threads": [
+"science"
+],
+"with": [
+"Peirce"
+]
+},
+{
+"date": "2026-07-30",
+"week": "2026-07-27",
+"start": "12:00 AM",
+"end": "4:42 AM",
+"start_min": 0,
+"minutes": 282,
+"running": false,
+"est": false,
+"topic": "The Fixation of Belief, I–III. New concepts: hope, nature, inference, simplex.",
+"threads": [
+"science",
+"math",
+"making"
+],
+"with": [
+"Peirce",
+"Kuhn"
+]
+},
+{
+"date": "2026-07-31",
+"week": "2026-07-27",
+"start": "2:47 PM",
+"end": "4:05 PM",
+"start_min": 887,
+"minutes": 78,
+"running": false,
+"est": false,
+"topic": "The Fixation of Belief, IV–VII.",
+"threads": [
+"science"
+],
+"with": [
+"Peirce"
+]
+},
+{
+"date": "2026-07-31",
+"week": "2026-07-27",
+"start": "4:39 PM",
+"end": "8:10 PM",
+"start_min": 999,
+"minutes": 211,
+"running": false,
+"est": false,
+"topic": "Metaphysics Alpha: craft and wonder.",
+"threads": [
+"ancients",
+"difference"
+],
+"with": [
+"Aristotle",
+"Descartes",
+"Deleuze"
+]
+},
+{
+"date": "2026-08-02",
+"week": "2026-07-27",
+"start": "2:34 PM",
+"end": "4:16 PM",
+"start_min": 874,
+"minutes": 102,
+"running": false,
+"est": false,
+"topic": "Passions of the Soul: wonder. Fascination and poetry.",
+"threads": [
+"poetry",
+"science"
+],
+"with": [
+"Descartes",
+"Wordsworth",
+"Keats"
+]
+},
+{
+"date": "2026-08-03",
+"week": "2026-08-03",
+"start": "12:01 AM",
+"end": "2:24 AM",
+"start_min": 1,
+"minutes": 143,
+"running": false,
+"est": false,
+"topic": "Poetry reading list reviewed.",
+"threads": [
+"poetry"
+],
+"with": [
+"Whitman",
+"Keats"
+]
+},
+{
+"date": "2026-08-03",
+"week": "2026-08-03",
+"start": "4:41 PM",
+"end": "7:36 PM",
+"start_min": 1001,
+"minutes": 175,
+"running": false,
+"est": false,
+"topic": "Synecdoche, apostrophe. The Prelude: There Was a Boy.",
+"threads": [
+"poetry"
+],
+"with": [
+"Wordsworth"
+]
+},
+{
+"date": "2026-08-03",
+"week": "2026-08-03",
+"start": "7:59 PM",
+"end": "9:29 PM",
+"start_min": 1199,
+"minutes": 90,
+"running": false,
+"est": false,
+"topic": "Self-Portrait in a Convex Mirror.",
+"threads": [
+"poetry"
+],
+"with": [
+"Ashbery"
+]
+},
+{
+"date": "2026-08-04",
+"week": "2026-08-03",
+"start": "9:01 AM",
+"end": "9:47 AM",
+"start_min": 541,
+"minutes": 46,
+"running": false,
+"est": false,
+"topic": "Where to start in mathematics. Surprisal and wonder.",
+"threads": [
+"math",
+"poetry"
+],
+"with": [
+"Ashbery"
+]
+},
+{
+"date": "2026-08-04",
+"week": "2026-08-03",
+"start": "11:52 AM",
+"end": "12:43 PM",
+"start_min": 712,
+"minutes": 51,
+"running": false,
+"est": false,
+"topic": "Rhizomatic.",
+"threads": [
+"difference"
+],
+"with": [
+"Deleuze"
+]
+},
+{
+"date": "2026-08-04",
+"week": "2026-08-03",
+"start": "2:17 PM",
+"end": "3:13 PM",
+"start_min": 857,
+"minutes": 56,
+"running": false,
+"est": false,
+"topic": "Brief session.",
+"threads": [],
+"with": []
+},
+{
+"date": "2026-08-04",
+"week": "2026-08-03",
+"start": "5:27 PM",
+"end": "7:03 PM",
+"start_min": 1047,
+"minutes": 96,
+"running": false,
+"est": false,
+"topic": "Paris Review interview. Self-Portrait notes.",
+"threads": [
+"poetry"
+],
+"with": [
+"Ashbery"
+]
+},
+{
+"date": "2026-08-05",
+"week": "2026-08-03",
+"start": "12:46 PM",
+"end": "2:34 PM",
+"start_min": 766,
+"minutes": 108,
+"running": false,
+"est": false,
+"topic": "Self-Portrait: papers, notes revised.",
+"threads": [
+"poetry"
+],
+"with": [
+"Ashbery"
+]
+},
+{
+"date": "2026-08-05",
+"week": "2026-08-03",
+"start": "3:32 PM",
+"end": "5:00 PM",
+"start_min": 932,
+"minutes": 88,
+"running": false,
+"est": false,
+"topic": "De Rerum Natura: the clinamen. Axiomatic method.",
+"threads": [
+"ancients",
+"math"
+],
+"with": [
+"Lucretius",
+"Virgil",
+"Tennyson"
+]
+},
+{
+"date": "2026-08-05",
+"week": "2026-08-03",
+"start": "5:09 PM",
+"end": "6:28 PM",
+"start_min": 1029,
+"minutes": 79,
+"running": false,
+"est": false,
+"topic": "De Rerum Natura: void, soul, anomaly.",
+"threads": [
+"ancients",
+"science"
+],
+"with": [
+"Lucretius",
+"Foucault"
+]
+},
+{
+"date": "2026-08-05",
+"week": "2026-08-03",
+"start": "6:51 PM",
+"end": "7:34 PM",
+"start_min": 1131,
+"minutes": 43,
+"running": false,
+"est": false,
+"topic": "Lucretius and Deleuze: immanence, the problem.",
+"threads": [
+"ancients",
+"difference"
+],
+"with": [
+"Lucretius",
+"Deleuze"
+]
+},
+{
+"date": "2026-08-06",
+"week": "2026-08-03",
+"start": "3:56 PM",
+"end": "4:50 PM",
+"start_min": 956,
+"minutes": 54,
+"running": false,
+"est": false,
+"topic": "Eidólons, close reading. Mathematician-poets.",
+"threads": [
+"poetry",
+"math"
+],
+"with": [
+"Whitman"
+]
+},
+{
+"date": "2026-08-06",
+"week": "2026-08-03",
+"start": "11:14 PM",
+"end": "11:37 PM",
+"start_min": 1394,
+"minutes": 23,
+"running": false,
+"est": false,
+"topic": "Whitman, Lucretius, Deleuze.",
+"threads": [
+"poetry",
+"ancients",
+"difference"
+],
+"with": [
+"Whitman",
+"Lucretius",
+"Deleuze"
+]
+},
+{
+"date": "2026-08-10",
+"week": "2026-08-10",
+"start": "10:31 AM",
+"end": "11:04 AM",
+"start_min": 631,
+"minutes": 33,
+"running": false,
+"est": false,
+"topic": "The clinamen in Book II.",
+"threads": [
+"ancients"
+],
+"with": [
+"Lucretius"
+]
+},
+{
+"date": "2026-08-10",
+"week": "2026-08-10",
+"start": "3:52 PM",
+"end": "4:54 PM",
+"start_min": 952,
+"minutes": 62,
+"running": false,
+"est": false,
+"topic": "The Prelude: order, editions.",
+"threads": [
+"poetry"
+],
+"with": [
+"Wordsworth"
+]
+},
+{
+"date": "2026-08-10",
+"week": "2026-08-10",
+"start": "5:59 PM",
+"end": "7:02 PM",
+"start_min": 1079,
+"minutes": 63,
+"running": false,
+"est": false,
+"topic": "Work not recorded.",
+"threads": [],
+"with": []
+},
+{
+"date": "2026-08-11",
+"week": "2026-08-10",
+"start": "9:01 AM",
+"end": "10:58 AM",
+"start_min": 541,
+"minutes": 117,
+"running": false,
+"est": false,
+"topic": "The Prelude, first notes. Kant, Coleridge, Bergson, Proust.",
+"threads": [
+"poetry",
+"science"
+],
+"with": [
+"Wordsworth",
+"Kant",
+"Coleridge",
+"Bergson"
+]
+},
+{
+"date": "2026-08-11",
+"week": "2026-08-10",
+"start": "2:26 PM",
+"end": "2:35 PM",
+"start_min": 866,
+"minutes": 9,
+"running": false,
+"est": false,
+"topic": "Brief session.",
+"threads": [],
+"with": []
+},
+{
+"date": "2026-10-04",
+"week": "2026-09-28",
+"start": "4:37 PM",
+"end": "8:05 PM",
+"start_min": 997,
+"minutes": 208,
+"running": false,
+"est": false,
+"topic": "The Death of the Author. Mallarmé, Valéry.",
+"threads": [
+"difference",
+"poetry"
+],
+"with": [
+"Barthes",
+"Mallarmé",
+"Valéry"
+]
+},
+{
+"date": "2026-10-04",
+"week": "2026-09-28",
+"start": "9:17 PM",
+"end": "12:00 AM",
+"start_min": 1277,
+"minutes": 163,
+"running": false,
+"est": false,
+"topic": "On the Notion of Cause.",
+"threads": [
+"science"
+],
+"with": [
+"Russell"
+]
+},
+{
+"date": "2026-12-25",
+"week": "2026-12-21",
+"start": "2:40 PM",
+"end": null,
+"start_min": 880,
+"minutes": 0,
+"running": true,
+"est": false,
+"topic": "Reading Feyerabend.",
+"threads": [
+"science"
+],
+"with": [
+"Feyerabend"
+]
+}
+]
+}
