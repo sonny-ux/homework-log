@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:42:42+00:00",
+ "updated": "2026-12-23T21:48:57+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -2097,7 +2097,7 @@
    "end_min": 240,
    "minutes": 240,
    "in_progress": false,
-   "topic": "Phil of Sci final prep: Obsidian study vault, Hempel DN positions. Paused 4:00 AM.",
+   "topic": "Phil of Sci final prep: Obsidian study vault, positions on Hempel's DN.",
    "refs": [
     "reading"
    ]
@@ -2144,6 +2144,70 @@
    "topic": "Physics final prep: unit 1; k/m, ω, differential equations; new guide pages.",
    "refs": [
     "reading"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "day": "Mon",
+   "week": "2026-12-20",
+   "class": "Lit Study",
+   "start": "7:20 PM",
+   "end": "9:30 PM",
+   "start_min": 1160,
+   "end_min": 1290,
+   "minutes": 130,
+   "in_progress": false,
+   "topic": "Lit Study: Paper 4 essay.",
+   "refs": [
+    "paper 4"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "day": "Tue",
+   "week": "2026-12-20",
+   "class": "Topology",
+   "start": "2:44 PM",
+   "end": "6:16 PM",
+   "start_min": 884,
+   "end_min": 1096,
+   "minutes": 212,
+   "in_progress": false,
+   "topic": "Topology final prep: the tube lemma.",
+   "refs": []
+  },
+  {
+   "date": "2026-12-22",
+   "day": "Tue",
+   "week": "2026-12-20",
+   "class": "Topology",
+   "start": "7:08 PM",
+   "end": "2:30 AM",
+   "start_min": 1148,
+   "end_min": 1440,
+   "minutes": 292,
+   "in_progress": false,
+   "topic": "Topology final prep: practice finals, compact-open topology, path homotopy, tube lemma.",
+   "refs": [
+    "homework 8",
+    "homework 9",
+    "homework 10"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "day": "Wed",
+   "week": "2026-12-20",
+   "class": "Lit Study",
+   "start": "1:08 PM",
+   "end": "4:48 PM",
+   "start_min": 788,
+   "end_min": 1008,
+   "minutes": 220,
+   "in_progress": false,
+   "topic": "Lit Study: work not reported.",
+   "refs": [
+    "paper 4"
    ]
   },
   {
