@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:42:42+00:00",
+ "updated": "2026-12-26T22:34:19+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -3048,6 +3048,17 @@
   },
   {
    "due": "2026-12-23",
+   "time": null,
+   "class": "Lit Study",
+   "title": "Final Project due",
+   "detail": "",
+   "done": false,
+   "source": "reminders",
+   "key": "",
+   "about": ""
+  },
+  {
+   "due": "2026-12-23",
    "time": "11:30 AM",
    "class": "Topology",
    "title": "Final exam",
@@ -3055,6 +3066,17 @@
    "done": false,
    "source": "hand",
    "key": "",
+   "about": ""
+  },
+  {
+   "due": "2026-12-28",
+   "time": null,
+   "class": "Topology",
+   "title": "Problem Set",
+   "detail": "",
+   "done": false,
+   "source": "reminders",
+   "key": "problem set",
    "about": ""
   }
  ]
