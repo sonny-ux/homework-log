@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:26:46+00:00",
+ "updated": "2026-12-26T21:41:58+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -3524,10 +3524,10 @@
    "day": "Sat",
    "week": "2026-12-20",
    "class": "Research",
-   "start": "3:46 PM",
+   "start": "3:38 PM",
    "end": "now",
-   "start_min": 946,
-   "end_min": 946,
+   "start_min": 938,
+   "end_min": 938,
    "minutes": 0,
    "in_progress": true,
    "topic": "Waddington landscapes and topology. Rand et al.",
