@@ -63,6 +63,7 @@ h2 .sub { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(
 .c-Phil-of-Sci { background: var(--yellow); color: var(--ink); }
 .c-Lit-Study { background: var(--black); color: var(--onc); }
 .c-Woolf { background: var(--grey); color: var(--ink); }
+.c-Research { background: #7d5aa6; color: #f6efdf; }
 .c-other { background: var(--off); color: var(--ink); }
 
 /* Today band */
@@ -581,8 +582,8 @@ h2 { font-size: 14px; } .scenewin figcaption { font-size: 11px !important; color
 <div class="sheetbg" id="sheetbg"></div><div class="sheet" id="sheet" role="dialog" aria-label="Day details"></div>
 </main>
 <script>
-var CLASSES = ['Topology', 'Physics III', 'Phil of Sci', 'Lit Study', 'Woolf'];
-var SHORT = {'Topology':'Top', 'Physics III':'Phys', 'Phil of Sci':'Phil', 'Lit Study':'Lit', 'Woolf':'Woolf'};
+var CLASSES = ['Topology', 'Physics III', 'Phil of Sci', 'Lit Study', 'Woolf', 'Research'];
+var SHORT = {'Topology':'Top', 'Physics III':'Phys', 'Phil of Sci':'Phil', 'Lit Study':'Lit', 'Woolf':'Woolf', 'Research':'Res'};
 var DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function cls(c){ return CLASSES.indexOf(c) >= 0 ? 'c-' + c.replace(/ /g, '-') : 'c-other'; }
@@ -1239,7 +1240,7 @@ document.querySelectorAll('nav.seg a').forEach(function(a){
   window.addEventListener('scroll', onScroll, {passive:true}); window.addEventListener('load', onScroll);
 })();
 
-var APP_BUILD = "4850ee4366";
+var APP_BUILD = "2c986c8dda";
 window.checkBuild = function(){
   if (APP_BUILD === "dev") return;
   fetch('index.html?check=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(t){
@@ -1702,7 +1703,7 @@ function skySetup(W, H){
   var back = []; for (var x = Math.round(P*0.22); x < P; x += 4 + Math.floor(rnd()*5)) back.push({x:x, w:6 + Math.floor(rnd()*6), h: Math.round(20 + 50*Math.exp(-Math.pow((x - P*0.62)/(P*0.25), 2)) + rnd()*14)});
   return {P:P, shore:shore, bl:bl, back:back};
 }
-var CLASS_COL = {'Topology':'#c4473a', 'Physics III':'#4d8fe0', 'Phil of Sci':'#e9c45a', 'Lit Study':'#3d9a65', 'Woolf':'#f3ead3'}, ESB_FILL = {last: null, end: 0};
+var CLASS_COL = {'Topology':'#c4473a', 'Physics III':'#4d8fe0', 'Phil of Sci':'#e9c45a', 'Lit Study':'#3d9a65', 'Woolf':'#f3ead3', 'Research':'#8a63b8'}, ESB_FILL = {last: null, end: 0};
 // the running session, if any: its class and how many minutes it has run, from the real clock
 function liveSession(){ if (!DATA) return null; var lv = DATA.sessions.filter(function(s){ return s.in_progress; }).sort(function(a, b){ return (b.date + String(b.start_min).padStart(4, '0')).localeCompare(a.date + String(a.start_min).padStart(4, '0')); })[0];
   if (!lv) return null; var p = lv.date.split('-'), st = new Date(+p[0], +p[1] - 1, +p[2], Math.floor(lv.start_min/60), lv.start_min % 60), m = (Date.now() - st)/60000;
@@ -1711,7 +1712,7 @@ function todayColour(){
   if (!DATA) return '#e9c45a'; var t = iso(today), by = {};
   DATA.sessions.forEach(function(s){ if (sday(s) === t) by[s['class']] = (by[s['class']] || 0) + (s.minutes || 0); });
   var top = Object.keys(by).sort(function(a, b){ return by[b] - by[a]; })[0];
-  return {'Topology':'#c4473a', 'Physics III':'#4d8fe0', 'Phil of Sci':'#e9c45a', 'Lit Study':'#3d9a65', 'Woolf':'#f3ead3'}[top] || '#e9c45a';
+  return {'Topology':'#c4473a', 'Physics III':'#4d8fe0', 'Phil of Sci':'#e9c45a', 'Lit Study':'#3d9a65', 'Woolf':'#f3ead3', 'Research':'#8a63b8'}[top] || '#e9c45a';
 }
 // panning scenes can be dragged: the finger overrides the scene's own sweep, then eases back into it
 var SPAN = {val: null, drag: null, until: 0, last: 0, max: 0, scale: 1};
