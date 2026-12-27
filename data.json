@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:53:45+00:00",
+ "updated": "2026-12-27T00:35:27+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -3525,12 +3525,12 @@
    "week": "2026-12-20",
    "class": "Research",
    "start": "3:38 PM",
-   "end": "now",
+   "end": "7:34 PM",
    "start_min": 938,
-   "end_min": 938,
-   "minutes": 0,
-   "in_progress": true,
-   "topic": "Waddington landscapes and topology. Rand et al. Research vault moved to iCloud.",
+   "end_min": 1174,
+   "minutes": 236,
+   "in_progress": false,
+   "topic": "Fundamental groups of cell paths; Ashbery's room; prior work. Vault moved to iCloud.",
    "refs": []
   }
  ],
