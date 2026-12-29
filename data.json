@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:35:27+00:00",
+ "updated": "2026-12-29T07:48:00+00:00",
  "sessions": [
   {
    "date": "2026-10-25",
@@ -4059,17 +4059,6 @@
    "detail": "Final exam Taken Mon 12/21. Remote; questions emailed at noon; submit on CourseWorks (Assignment 3: FINAL EXAM) by 3:00 PM; open book, open notes (professor's email, confirmed 12/20). About 7 questions, answer 3 or 4 long-form, in the style of the paper prompts (you, 12/20).",
    "done": true,
    "source": "hand",
-   "key": "",
-   "about": ""
-  },
-  {
-   "due": "2026-12-23",
-   "time": null,
-   "class": "Lit Study",
-   "title": "Final Project due",
-   "detail": "",
-   "done": false,
-   "source": "reminders",
    "key": "",
    "about": ""
   },
